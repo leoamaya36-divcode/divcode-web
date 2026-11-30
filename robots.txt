@@ -1,0 +1,13 @@
+# Configuración de rastreo para motores de búsqueda - DIVCODE
+User-agent: *
+Allow: /
+Allow: /sitemap.xml
+Allow: /assets/
+Allow: /src/assets/
+
+# Rutas internas excluidas del rastreo
+Disallow: /.aistudio/
+Disallow: /node_modules/
+
+# Sitemap XML automatizado
+Sitemap: https://divcode.com.ar/sitemap.xml

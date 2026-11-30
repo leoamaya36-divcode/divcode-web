@@ -1,0 +1,3692 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DIVCODE | Desarrollo Web y Marketing Digital en Mendoza</title>
+    <meta
+      name="description"
+      content="Creamos sitios web, tiendas online y estrategias de marketing digital que convierten visitas en clientes. Consultá con nuestra agencia en Mendoza."
+    />
+    <meta
+      name="keywords"
+      content="desarrollo web Mendoza, diseño web Argentina, landing page, tienda online, marketing digital Mendoza, Meta Ads, Google Ads, SEO técnico, DIVCODE"
+    />
+    <meta name="author" content="DIVCODE" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta name="geo.region" content="AR-M" />
+    <meta name="geo.placename" content="Mendoza, Argentina" />
+    <meta name="geo.position" content="-32.8895;-68.8458" />
+    <meta name="ICBM" content="-32.8895, -68.8458" />
+    <meta name="theme-color" content="#0b0d0c" />
+    <link rel="canonical" href="https://divcode.com.ar/" id="canonicalUrlLink" />
+    <link rel="alternate" hreflang="es" href="https://divcode.com.ar/" id="hreflangEsLink" />
+    <link rel="alternate" hreflang="es-AR" href="https://divcode.com.ar/" id="hreflangEsArLink" />
+    <link rel="alternate" hreflang="en" href="https://divcode.com.ar/?lang=en" id="hreflangEnLink" />
+    <link rel="alternate" hreflang="x-default" href="https://divcode.com.ar/" id="hreflangDefaultLink" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+
+    <!-- Open Graph (Facebook, WhatsApp, LinkedIn, Slack, Discord) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="DIVCODE" />
+    <meta property="og:locale" content="es_AR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:url" content="https://divcode.com.ar/" />
+    <meta property="og:title" content="DIVCODE | Desarrollo Web y Marketing Digital en Mendoza" />
+    <meta
+      property="og:description"
+      content="Creamos sitios web, tiendas online y estrategias de marketing digital que convierten visitas en clientes. Consultá con nuestra agencia en Mendoza."
+    />
+    <meta property="og:image" content="https://divcode.com.ar/assets/aistudio/divcode-portada_db6c2a52.webp" />
+    <meta property="og:image:type" content="image/webp" />
+    <meta property="og:image:width" content="800" />
+    <meta property="og:image:height" content="500" />
+    <meta
+      property="og:image:alt"
+      content="DIVCODE - Desarrollo Web y Marketing Digital en Mendoza: más de 40 proyectos completados y 30 clientes satisfechos"
+    />
+
+    <!-- Twitter / X Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://divcode.com.ar/" />
+    <meta name="twitter:title" content="DIVCODE | Desarrollo Web y Marketing Digital en Mendoza" />
+    <meta
+      name="twitter:description"
+      content="Creamos sitios web, tiendas online y estrategias de marketing digital que convierten visitas en clientes. Consultá con nuestra agencia en Mendoza."
+    />
+    <meta name="twitter:image" content="https://divcode.com.ar/assets/aistudio/divcode-portada_db6c2a52.webp" />
+    <meta
+      name="twitter:image:alt"
+      content="DIVCODE - Desarrollo Web y Marketing Digital en Mendoza: más de 40 proyectos completados y 30 clientes satisfechos"
+    />
+
+    <link rel="icon" type="image/png" href="/assets/aistudio/divcode-logo_41ca1d5f.png" />
+    <link rel="apple-touch-icon" href="/assets/aistudio/divcode-logo_41ca1d5f.png" />
+    <link rel="preload" as="image" href="/assets/aistudio/divcode-portada_db6c2a52.webp" fetchpriority="high" />
+
+    <!-- =====================================================================
+         GOOGLE ANALYTICS 4 (GA4 - gtag.js)
+         Reemplazá 'G-XXXXXXXXXX' por tu ID real de medición de GA4.
+    ====================================================================== -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.DIVCODE_GA4_ID = 'G-XXXXXXXXXX';
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      window.gtag = gtag;
+      gtag('js', new Date());
+      gtag('config', window.DIVCODE_GA4_ID, {
+        anonymize_ip: true,
+        send_page_view: true
+      });
+    </script>
+
+    <!-- Carga temprana del idioma según parámetro ?lang= o localStorage y activación segura de animaciones -->
+    <script>
+      (function () {
+        try {
+          const urlLang = new URLSearchParams(window.location.search).get('lang');
+          if (urlLang === 'en' || urlLang === 'es') {
+            document.documentElement.setAttribute('lang', urlLang);
+          } else {
+            const savedLang = localStorage.getItem('divcode-lang');
+            const lang = savedLang === 'en' || savedLang === 'es' ? savedLang : 'es';
+            document.documentElement.setAttribute('lang', lang);
+          }
+        } catch (e) {
+          document.documentElement.setAttribute('lang', 'es');
+        }
+
+        try {
+          const prefersReduced =
+            window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          if (!prefersReduced && 'IntersectionObserver' in window) {
+            document.documentElement.classList.add('dc-anim-ready');
+          }
+        } catch (e) {
+          // Mantiene visibilidad inmediata si falla la detección
+        }
+      })();
+    </script>
+
+    <!-- =====================================================================
+         FUENTE DE GOOGLE FONTS (Plus Jakarta Sans)
+         Podés cambiarla fácilmente desde https://fonts.google.com
+    ====================================================================== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- =====================================================================
+         BOOTSTRAP 5.3 CSS & BOOTSTRAP ICONS (VÍA CDN)
+    ====================================================================== -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- =====================================================================
+         ESTILOS PERSONALIZADOS DE DIVCODE
+         Editá los colores o espaciados principales dentro de :root en index.css
+    ====================================================================== -->
+    <link rel="stylesheet" href="/index.css" />
+  </head>
+
+  <body>
+    <!-- =====================================================================
+         1. NAVBAR FIJO (FIXED-TOP)
+         Editá los textos de navegación o el enlace de contacto directo.
+    ====================================================================== -->
+    <header>
+      <nav class="navbar navbar-expand-lg fixed-top navbar-divcode" aria-label="Navegación principal">
+        <div class="nav-scroll-progress" aria-hidden="true">
+          <div class="nav-scroll-progress__bar" id="navScrollProgressBar"></div>
+        </div>
+        <div class="container">
+          <!-- Marca / Logo DIVCODE -->
+          <a
+            class="navbar-brand-divcode"
+            href="#inicio"
+            aria-label="DIVCODE - Ir al inicio"
+            data-i18n-aria="nav.brandAria"
+          >
+            <img
+              src="/assets/aistudio/divcode-logo_41ca1d5f.png"
+              alt="Logo de DIVCODE, agencia de desarrollo web y marketing digital"
+              data-i18n-alt="nav.logoAlt"
+              class="brand-logo-img"
+              width="290"
+              height="42"
+              loading="eager"
+              decoding="async"
+            />
+          </a>
+
+          <!-- Controles derechos en mobile: Selector de idioma (ES/EN) + Menú hamburguesa -->
+          <div class="d-flex align-items-center gap-2 order-lg-3 ms-auto ms-lg-0">
+            <div
+              class="lang-switch"
+              role="group"
+              aria-label="Selector de idioma"
+              data-i18n-aria="nav.langSwitchAria"
+            >
+              <button
+                type="button"
+                class="lang-btn is-active"
+                data-lang="es"
+                aria-pressed="true"
+                aria-label="Cambiar idioma a Español"
+              >
+                ES
+              </button>
+              <button
+                type="button"
+                class="lang-btn"
+                data-lang="en"
+                aria-pressed="false"
+                aria-label="Switch language to English"
+              >
+                EN
+              </button>
+            </div>
+
+            <button
+              class="navbar-toggler navbar-toggler-divcode"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarMain"
+              aria-controls="navbarMain"
+              aria-expanded="false"
+              aria-label="Abrir menú de navegación"
+              data-i18n-aria="nav.togglerAria"
+            >
+              <i class="bi bi-list fs-4" aria-hidden="true"></i>
+            </button>
+          </div>
+
+          <!-- Enlaces y botón principal -->
+          <div class="collapse navbar-collapse order-lg-2" id="navbarMain">
+            <ul class="navbar-nav mx-auto mb-3 mb-lg-0 gap-lg-2 pt-3 pt-lg-0" id="navbarSpyList">
+              <li class="nav-item">
+                <a class="nav-link" href="#inicio" data-i18n="nav.home">Inicio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#nosotros" data-i18n="nav.about">Nosotros</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#soluciones" data-i18n="nav.solutions">Soluciones Web</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#marketing" data-i18n="nav.marketing">Marketing Digital</a>
+              </li>
+              <li class="nav-spy-indicator" id="navSpyIndicator" aria-hidden="true"></li>
+            </ul>
+
+            <div class="d-flex pb-2 pb-lg-0 me-lg-2">
+              <!-- Editá el mensaje prearmado en el diccionario TRANSLATIONS -->
+              <a
+                href="https://wa.me/5492634383190?text=Hola%20DIVCODE%2C%20quiero%20hacer%20una%20consulta%20sobre%20sus%20servicios."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-neon w-100 w-lg-auto py-2 px-3 js-wa-link"
+                data-wa-msg="Hola DIVCODE, quiero hacer una consulta sobre sus servicios."
+                data-i18n-wa="wa.nav"
+              >
+                <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                <span data-i18n="nav.cta">Hablemos</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- =====================================================================
+           2. HERO / PORTADA
+           Editá el titular H1, la bajada y el mensaje del botón "QUIERO MI WEB".
+      ====================================================================== -->
+      <section id="inicio" class="section-hero">
+        <canvas id="heroParticlesCanvas" class="hero-particles-canvas" aria-hidden="true"></canvas>
+        <div class="container">
+          <div class="row align-items-center gy-5">
+            <div class="col-lg-6">
+              <p class="hero-kicker dc-kicker-reveal mb-3" data-i18n="hero.kicker">Desarrollo Web y Marketing Digital</p>
+              <h1 class="hero-title dc-title-reveal mb-4">
+                <span data-i18n="hero.titlePrefix">Creamos sitios web y marketing digital que</span>
+                <span class="hero-title-accent" data-i18n="hero.titleAccent">convierten visitas en clientes</span>
+              </h1>
+              <p class="lead-copy dc-muted-primary mb-4" data-i18n="hero.lead" data-dc-anim="fade-up-blur" data-dc-delay="120">
+                Diseñamos experiencias digitales claras, rápidas y pensadas para generar consultas reales, ventas sostenidas y presencia profesional para tu negocio.
+              </p>
+
+              <div class="d-flex flex-wrap align-items-center gap-3 pt-2" data-dc-anim="fade-up" data-dc-delay="220">
+                <a
+                  href="https://wa.me/5492634383190?text=Hola%20DIVCODE%2C%20quiero%20mi%20web%20y%20recibir%20asesoramiento."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-neon px-4 py-3 js-wa-link"
+                  data-wa-msg="Hola DIVCODE, quiero mi web y recibir asesoramiento."
+                  data-i18n-wa="wa.hero"
+                >
+                  <span data-i18n="hero.cta">QUIERO MI WEB</span>
+                  <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                </a>
+                <a href="#soluciones" class="footer-link fw-semibold px-2 py-2 text-decoration-underline" data-i18n="hero.secondaryLink">
+                  Ver soluciones web
+                </a>
+              </div>
+            </div>
+
+            <!-- Imagen de portada DIVCODE (+40 Proyectos Completados / +30 Clientes Satisfechos) -->
+            <div class="col-lg-6">
+              <div class="hero-visual-stage" data-dc-anim="image-reveal" data-dc-delay="180" aria-label="DIVCODE: más de 40 proyectos completados y más de 30 clientes satisfechos" data-i18n-aria="hero.visualAria">
+                <img
+                  src="/assets/aistudio/divcode-portada_db6c2a52.webp"
+                  alt="Portada de DIVCODE: desarrollo web y marketing digital con más de 40 proyectos completados y más de 30 clientes satisfechos"
+                  data-i18n-alt="hero.portadaAlt"
+                  class="hero-portada-img"
+                  width="800"
+                  height="500"
+                  loading="eager"
+                  decoding="async"
+                  fetchpriority="high"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           3. DETRÁS DE CADA PROYECTO, HAY PERSONAS (FONDO CLARO)
+           Incluye relato, enlaces sociales y diagrama de flujo en HTML/CSS.
+      ====================================================================== -->
+      <section id="nosotros" class="section-light">
+        <div class="container">
+          <div class="row align-items-end justify-content-between gy-4 mb-5">
+            <div class="col-lg-7">
+              <p class="section-kicker-light dc-kicker-reveal mb-2" data-i18n="about.kicker">Sobre nosotros</p>
+              <h2 class="section-heading dc-title-reveal mb-3" data-i18n="about.title">Agencia digital en Argentina: detrás de cada proyecto hay personas</h2>
+              <p class="body-copy dc-muted-alt mb-0" data-i18n="about.body" data-dc-anim="fade-up-blur" data-dc-delay="110">
+                Somos un equipo multidisciplinario de Mendoza apasionado por la tecnología, el diseño y los negocios reales. Escuchamos tus objetivos, analizamos tu mercado y construimos herramientas digitales con criterio humano, comunicación directa y foco en resultados medibles.
+              </p>
+            </div>
+
+            <!-- Íconos / Enlaces a redes sociales (Editá los href con tus URLs reales) -->
+            <div class="col-lg-auto" data-dc-anim="fade-left" data-dc-delay="90">
+              <p class="small fw-bold text-uppercase dc-muted-alt mb-2" data-i18n="about.socialLabel">Conectá con el equipo</p>
+              <div class="d-flex flex-wrap gap-2" data-dc-anim="list-stagger" data-dc-delay="150">
+                <a
+                  href="https://instagram.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link-btn"
+                  aria-label="Instagram de DIVCODE"
+                >
+                  <i class="bi bi-instagram" aria-hidden="true"></i>
+                </a>
+                <a
+                  href="https://linkedin.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link-btn"
+                  aria-label="LinkedIn de DIVCODE"
+                >
+                  <i class="bi bi-linkedin" aria-hidden="true"></i>
+                </a>
+                <a
+                  href="https://wa.me/5492634383190?text=Hola%20DIVCODE%2C%20quiero%20conocer%20m%C3%A1s%20sobre%20su%20forma%20de%20trabajo."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link-btn js-wa-link"
+                  data-wa-msg="Hola DIVCODE, quiero conocer más sobre su forma de trabajo."
+                  data-i18n-wa="wa.about"
+                  aria-label="WhatsApp de DIVCODE"
+                >
+                  <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                </a>
+                <a
+                  href="mailto:hola@divcode.com.ar"
+                  class="social-link-btn"
+                  aria-label="Enviar correo a DIVCODE"
+                  data-i18n-aria="about.emailAria"
+                >
+                  <i class="bi bi-envelope" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Diagrama de proceso "Proyecto Digital" en HTML/CSS/Bootstrap -->
+          <div class="process-diagram-wrapper" data-dc-anim="zoom-fade" data-dc-delay="60">
+            <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-2 mb-4">
+              <div>
+                <h3 class="h5 fw-bold dc-title-reveal mb-1" data-i18n="process.title">Flujo de trabajo: Desarrollo Web y Estrategia Digital</h3>
+                <p class="small dc-muted-alt mb-0" data-i18n="process.subtitle" data-dc-anim="fade-up-blur" data-dc-delay="110">
+                  Cinco etapas ordenadas para pasar de la idea inicial a un canal de ventas activo.
+                </p>
+              </div>
+              <span class="small fw-semibold dc-muted-alt" data-i18n="process.badge" data-dc-anim="fade-left" data-dc-delay="140">Proceso completo de punta a punta</span>
+            </div>
+
+            <div class="row g-3 row-cols-1 row-cols-sm-2 row-cols-lg-5">
+              <!-- Paso 1 -->
+              <div class="col process-col" data-dc-anim="card-rise" data-dc-delay="0">
+                <div class="process-step-card">
+                  <span class="process-step-number">01</span>
+                  <h4 class="h6 fw-bold mb-2" data-i18n="process.step1Title">Diagnóstico</h4>
+                  <p class="small dc-muted-alt mb-0" data-i18n="process.step1Body">
+                    Analizamos tu negocio, competencia y propuesta de valor para definir objetivos concretos.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Paso 2 -->
+              <div class="col process-col" data-dc-anim="card-rise" data-dc-delay="85">
+                <div class="process-step-card">
+                  <span class="process-step-number">02</span>
+                  <h4 class="h6 fw-bold mb-2" data-i18n="process.step2Title">Medir</h4>
+                  <p class="small dc-muted-alt mb-0" data-i18n="process.step2Body">
+                    Definimos métricas clave, eventos de conversión e indicadores reales antes de construir.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Paso 3 -->
+              <div class="col process-col" data-dc-anim="card-rise" data-dc-delay="170">
+                <div class="process-step-card">
+                  <span class="process-step-number">03</span>
+                  <h4 class="h6 fw-bold mb-2" data-i18n="process.step3Title">Desarrollo Web</h4>
+                  <p class="small dc-muted-alt mb-0" data-i18n="process.step3Body">
+                    Diseñamos y programamos un sitio rápido, claro y optimizado para celulares y buscadores.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Paso 4 -->
+              <div class="col process-col" data-dc-anim="card-rise" data-dc-delay="255">
+                <div class="process-step-card">
+                  <span class="process-step-number">04</span>
+                  <h4 class="h6 fw-bold mb-2" data-i18n="process.step4Title">Estrategia Digital</h4>
+                  <p class="small dc-muted-alt mb-0" data-i18n="process.step4Body">
+                    Activamos campañas, contenidos y embudos alineados para atraer tráfico calificado.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Paso 5 -->
+              <div class="col process-col" data-dc-anim="card-rise" data-dc-delay="340">
+                <div class="process-step-card process-step-card--final">
+                  <span class="process-step-number">05</span>
+                  <h4 class="h6 fw-bold mb-2" data-i18n="process.step5Title">Lanzamiento</h4>
+                  <p class="small mb-0" data-i18n="process.step5Body">
+                    Publicamos, medimos el rendimiento inicial y acompañamos la evolución de tu proyecto.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           4. POR QUÉ TRABAJAR CON NOSOTROS
+      ====================================================================== -->
+      <section id="diferenciales" class="section-light-muted border-top border-bottom">
+        <div class="container">
+          <div class="row mb-4 pb-2">
+            <div class="col-lg-8">
+              <p class="section-kicker-light dc-kicker-reveal mb-2" data-i18n="pillars.kicker">Nuestros pilares</p>
+              <h2 class="section-heading dc-title-reveal mb-2" data-i18n="pillars.title">Por qué elegir nuestra agencia de desarrollo web y marketing</h2>
+              <p class="body-copy dc-muted-alt mb-0" data-i18n="pillars.subtitle" data-dc-anim="fade-up-blur" data-dc-delay="100">
+                Combinamos criterio técnico y visión comercial para que cada inversión digital tenga sentido para tu empresa.
+              </p>
+            </div>
+          </div>
+
+          <div class="row g-4">
+            <!-- Tarjeta 1 -->
+            <div class="col-md-4" data-dc-anim="card-rise" data-dc-delay="0">
+              <article class="value-card">
+                <div class="value-icon-box" aria-hidden="true">
+                  <i class="bi bi-bullseye"></i>
+                </div>
+                <h3 class="h5 fw-bold mb-3" data-i18n="pillars.card1Title">Diseño web orientado a conversión y resultados</h3>
+                <p class="body-copy dc-muted-alt mb-0" data-i18n="pillars.card1Body">
+                  No diseñamos páginas solo para cumplir. Cada sección, mensaje y botón está pensado para transformar visitas en consultas o ventas concretas.
+                </p>
+              </article>
+            </div>
+
+            <!-- Tarjeta 2 -->
+            <div class="col-md-4" data-dc-anim="card-rise" data-dc-delay="120">
+              <article class="value-card">
+                <div class="value-icon-box" aria-hidden="true">
+                  <i class="bi bi-graph-up-arrow"></i>
+                </div>
+                <h3 class="h5 fw-bold mb-3" data-i18n="pillars.card2Title">Optimización SEO y crecimiento digital continuo</h3>
+                <p class="body-copy dc-muted-alt mb-0" data-i18n="pillars.card2Body">
+                  Tu negocio cambia y el mercado también. Medimos datos reales para optimizar campañas, mejorar conversiones y escalar lo que funciona.
+                </p>
+              </article>
+            </div>
+
+            <!-- Tarjeta 3 -->
+            <div class="col-md-4" data-dc-anim="card-rise" data-dc-delay="240">
+              <article class="value-card">
+                <div class="value-icon-box" aria-hidden="true">
+                  <i class="bi bi-shield-check"></i>
+                </div>
+                <h3 class="h5 fw-bold mb-3" data-i18n="pillars.card3Title">Transparencia en desarrollo y campañas digitales</h3>
+                <p class="body-copy dc-muted-alt mb-0" data-i18n="pillars.card3Body">
+                  Sabés en todo momento en qué etapa está tu proyecto, qué entregables recibís y cuáles son los próximos pasos, sin letra chica ni tecnicismos vacíos.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           5. SOLUCIONES WEB A MEDIDA (FONDO OSCURO, PADDING EQUILIBRADO)
+      ====================================================================== -->
+      <section id="soluciones" class="section-dark">
+        <div class="container">
+          <div class="row align-items-end justify-content-between gy-3 mb-4 pb-2">
+            <div class="col-lg-8">
+              <p class="hero-kicker dc-kicker-reveal mb-2" data-i18n="solutions.kicker">Desarrollo web</p>
+              <h2 class="section-heading dc-title-reveal mb-2" data-i18n="solutions.title">Soluciones de Desarrollo Web a medida</h2>
+              <p class="lead-copy dc-muted-primary mb-0" data-i18n="solutions.subtitle" data-dc-anim="fade-up-blur" data-dc-delay="100">
+                Arquitectura limpia, carga veloz y diseño adaptado a cada etapa comercial de tu marca.
+              </p>
+            </div>
+          </div>
+
+          <!-- Bloque 1: Landing page -->
+          <div class="solution-row" data-dc-anim="fade-up" data-dc-delay="0">
+            <div class="row align-items-center gy-3">
+              <div class="col-lg-5 d-flex align-items-center gap-2 gap-sm-3">
+                <span class="solution-index" data-dc-anim="zoom-fade" data-dc-delay="60">01</span>
+                <div class="solution-thumb-frame" data-dc-anim="image-reveal" data-dc-delay="90">
+                  <img
+                    src="/src/assets/images/solution_landing_bw_1795490146810.jpg"
+                    alt="Laptop en blanco y negro mostrando una landing page orientada a conversión"
+                    data-i18n-alt="solutions.row1Alt"
+                    class="solution-thumb-img"
+                    width="1200"
+                    height="896"
+                    referrerPolicy="no-referrer"
+                    loading="lazy"
+                    decoding="async"
+                    fetchpriority="low"
+                  />
+                </div>
+                <h3 class="solution-title" data-i18n="solutions.row1Title" data-dc-anim="fade-right" data-dc-delay="120">Landing page de alta conversión</h3>
+              </div>
+              <div class="col-lg-7" data-dc-anim="fade-left" data-dc-delay="160">
+                <p class="solution-text" data-i18n="solutions.row1Body">
+                  Página enfocada al 100% en una acción específica: captar leads, promocionar un servicio puntual o potenciar campañas de anuncios en Meta y Google.
+                </p>
+                <p class="solution-meta mb-0" data-i18n="solutions.row1Meta">
+                  Incluye estructura persuasiva · Integración directa a WhatsApp · Optimización mobile y velocidad.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bloque 2: Web institucional -->
+          <div class="solution-row" data-dc-anim="fade-up" data-dc-delay="40">
+            <div class="row align-items-center gy-3">
+              <div class="col-lg-5 d-flex align-items-center gap-2 gap-sm-3">
+                <span class="solution-index" data-dc-anim="zoom-fade" data-dc-delay="90">02</span>
+                <div class="solution-thumb-frame" data-dc-anim="image-reveal" data-dc-delay="120">
+                  <img
+                    src="/src/assets/images/solution_corporate_bw_1795490147404.jpg"
+                    alt="Oficina corporativa en blanco y negro con monitor mostrando una web institucional"
+                    data-i18n-alt="solutions.row2Alt"
+                    class="solution-thumb-img"
+                    width="1200"
+                    height="896"
+                    referrerPolicy="no-referrer"
+                    loading="lazy"
+                    decoding="async"
+                    fetchpriority="low"
+                  />
+                </div>
+                <h3 class="solution-title" data-i18n="solutions.row2Title" data-dc-anim="fade-right" data-dc-delay="150">Web institucional y corporativa</h3>
+              </div>
+              <div class="col-lg-7" data-dc-anim="fade-left" data-dc-delay="190">
+                <p class="solution-text" data-i18n="solutions.row2Body">
+                  Presencia digital sólida para empresas y estudios profesionales que necesitan transmitir trayectoria, ordenar sus servicios y generar confianza desde el primer clic.
+                </p>
+                <p class="solution-meta mb-0" data-i18n="solutions.row2Meta">
+                  Incluye múltiples secciones · SEO técnico base · Diseño corporativo escalable.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bloque 3: Tienda online -->
+          <div class="solution-row" data-dc-anim="fade-up" data-dc-delay="80">
+            <div class="row align-items-center gy-3">
+              <div class="col-lg-5 d-flex align-items-center gap-2 gap-sm-3">
+                <span class="solution-index" data-dc-anim="zoom-fade" data-dc-delay="120">03</span>
+                <div class="solution-thumb-frame" data-dc-anim="image-reveal" data-dc-delay="150">
+                  <img
+                    src="/src/assets/images/solution_ecommerce_bw_1795490147559.jpg"
+                    alt="Tienda online e-commerce en blanco y negro en celular y laptop junto a paquete de envío"
+                    data-i18n-alt="solutions.row3Alt"
+                    class="solution-thumb-img"
+                    width="1200"
+                    height="896"
+                    referrerPolicy="no-referrer"
+                    loading="lazy"
+                    decoding="async"
+                    fetchpriority="low"
+                  />
+                </div>
+                <h3 class="solution-title" data-i18n="solutions.row3Title" data-dc-anim="fade-right" data-dc-delay="180">Tienda online e-commerce</h3>
+              </div>
+              <div class="col-lg-7" data-dc-anim="fade-left" data-dc-delay="220">
+                <p class="solution-text" data-i18n="solutions.row3Body">
+                  E-commerce completo y autoadministrable para vender las 24 horas con catálogo organizado, medios de pago locales y envíos integrados.
+                </p>
+                <p class="solution-meta mb-0" data-i18n="solutions.row3Meta">
+                  Incluye gestión de stock · Pasarelas de pago argentinas · Experiencia de compra ágil.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- CTA de cierre de sección -->
+          <div class="pt-4 mt-2 d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3">
+            <p class="mb-0 dc-muted-primary" data-i18n="solutions.note" data-dc-anim="fade-right" data-dc-delay="60">
+              ¿No sabés cuál formato se adapta mejor a tu negocio? Lo definimos juntos en una charla rápida.
+            </p>
+            <a
+              href="https://wa.me/5492634383190?text=Hola%20DIVCODE%2C%20quiero%20consultar%20por%20una%20Soluci%C3%B3n%20Web%20a%20medida."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-neon px-4 py-3 flex-shrink-0 js-wa-link"
+              data-wa-msg="Hola DIVCODE, quiero consultar por una Solución Web a medida."
+              data-i18n-wa="wa.solutions"
+              data-dc-anim="fade-left"
+              data-dc-delay="140"
+            >
+              <span data-i18n="solutions.cta">CONSULTAR SOLUCIÓN WEB</span>
+              <i class="bi bi-whatsapp" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           6. SECCIÓN DE MARKETING Y PLANES
+           Editá aquí nombres de planes, beneficios y mensajes de WhatsApp.
+      ====================================================================== -->
+      <section id="marketing" class="section-marketing-intro">
+        <div class="container">
+          <div class="row gy-4 gy-lg-5 align-items-center">
+            <div class="col-lg-6">
+              <p class="section-kicker-light dc-kicker-reveal mb-2" data-i18n="marketing.kicker">Marketing digital</p>
+              <h2 class="section-heading dc-title-reveal mb-3" data-i18n="marketing.title">
+                Marketing digital integral: Meta Ads, Google Ads y SEO para crecer
+              </h2>
+              <p class="lead-copy dc-muted-alt mb-4" data-i18n="marketing.subtitle" data-dc-anim="fade-up-blur" data-dc-delay="110">
+                Alineamos contenido, pauta publicitaria y sitio web para que cada peso invertido trabaje en un mismo sistema de adquisición de clientes.
+              </p>
+              <!-- Frase destacada con menor peso visual que el título principal -->
+              <blockquote class="marketing-quote mb-0" data-i18n="marketing.quote" data-dc-anim="fade-right" data-dc-delay="170">
+                “Cada día sin una estrategia digital sólida son clientes que elegís dejarle a tu competencia.”
+              </blockquote>
+            </div>
+
+            <div class="col-lg-6" data-dc-anim="zoom-fade" data-dc-delay="140">
+              <div class="marketing-chart-card">
+                <div class="marketing-chart-header">
+                  <div>
+                    <p class="marketing-chart-kicker" data-i18n="marketing.chartKicker">Proyección estimada · Plan integral</p>
+                    <h3 class="marketing-chart-title" data-i18n="marketing.chartTitle">Crecimiento estimado de conversiones</h3>
+                  </div>
+                  <div class="marketing-chart-kpi">
+                    <span class="marketing-chart-kpi__value" data-i18n="marketing.chartMetric">+215%</span>
+                    <span class="marketing-chart-kpi__label" data-i18n="marketing.chartMetricSub">en 6 meses</span>
+                  </div>
+                </div>
+
+                <div
+                  id="marketingGrowthChart"
+                  class="marketing-chart-stage"
+                  role="img"
+                  aria-label="Gráfico de barras de crecimiento estimado de conversiones en 6 meses con plan integral de marketing"
+                  data-i18n-aria="marketing.chartAria"
+                ></div>
+
+                <div class="marketing-chart-detail" id="marketingChartDetail" aria-live="polite">
+                  <span id="marketingChartDetailText" data-i18n="marketing.chartHint">
+                    Pasá el cursor o tocá una barra para ver el detalle de cada etapa.
+                  </span>
+                  <span class="marketing-chart-detail__metric" id="marketingChartDetailMetric">+215%</span>
+                </div>
+
+                <p class="marketing-chart-note" data-i18n="marketing.chartDisclaimer">
+                  Proyección ilustrativa basada en la combinación de web optimizada, pauta paga y SEO continuo.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="planes" class="section-plans">
+        <div class="container">
+          <div class="row mb-4 pt-lg-4">
+            <div class="col-12 text-center text-lg-start">
+              <h2 class="h2 fw-extrabold dc-heading-primary plans-heading dc-title-reveal mb-2" data-i18n="plans.title">PLANES DE MARKETING DIGITAL</h2>
+              <p class="mb-0 dc-muted-primary" data-i18n="plans.subtitle" data-dc-anim="fade-up-blur" data-dc-delay="100">
+                Propuestas sin precios fijos en tabla: armamos el presupuesto según el tamaño y las metas de tu empresa.
+              </p>
+            </div>
+          </div>
+
+          <div class="row g-4 align-items-stretch">
+            <!-- PLAN 1: Destacado Verde Neón (TEXTO OSCURO OBLIGATORIO #0b0d0c) -->
+            <div class="col-lg-4" data-dc-anim="card-rise" data-dc-delay="0">
+              <article class="plan-card plan-card--featured">
+                <span class="plan-kicker" data-i18n="plans.p1Kicker">Más elegido · Impulso inicial</span>
+                <h3 class="plan-title" data-i18n="plans.p1Title">Plan Impulso Digital</h3>
+                <p class="plan-desc" data-i18n="plans.p1Desc">
+                  Ideal para comercios y servicios que quieren ordenar su presencia y empezar a recibir consultas constantes por WhatsApp.
+                </p>
+                <p class="plan-scope-note" data-i18n="plans.scopeNote">Modalidad: Presupuesto a medida · Consultar</p>
+                <hr class="plan-divider" />
+                <ul class="plan-list" data-dc-anim="list-stagger" data-dc-delay="140">
+                  <li>
+                    <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                    <span data-i18n="plans.p1B1">Diagnóstico inicial de marca y canales digitales.</span>
+                  </li>
+                  <li>
+                    <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                    <span data-i18n="plans.p1B2">Gestión estratégica de campañas en Meta Ads.</span>
+                  </li>
+                  <li>
+                    <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                    <span data-i18n="plans.p1B3">Diseño de piezas enfocadas en conversión.</span>
+                  </li>
+                  <li>
+                    <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                    <span data-i18n="plans.p1B4">Optimización de perfil y enlace directo a WhatsApp.</span>
+                  </li>
+                  <li>
+                    <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                    <span data-i18n="plans.p1B5">Reporte mensual claro con métricas clave.</span>
+                  </li>
+                </ul>
+                <div class="mt-auto">
+                  <a
+                    href="https://wa.me/5492634383190?text=Hola%20DIVCODE%2C%20quiero%20consultar%20por%20el%20Plan%20Impulso%20Digital."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-dark-contrast w-100 js-wa-link"
+                    data-wa-msg="Hola DIVCODE, quiero consultar por el Plan Impulso Digital."
+                    data-i18n-wa="wa.plan1"
+                  >
+                    <span data-i18n="plans.cta">QUIERO ESTE PLAN</span>
+                    <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </article>
+            </div>
+
+            <!-- PLAN 2: Tarjeta Oscura Neutra -->
+            <div class="col-lg-4" data-dc-anim="card-rise" data-dc-delay="120">
+              <article class="plan-card plan-card--dark">
+                <span class="plan-kicker" data-i18n="plans.p2Kicker">Crecimiento comercial</span>
+                <h3 class="plan-title" data-i18n="plans.p2Title">Plan Crecimiento 360</h3>
+                <p class="plan-desc" data-i18n="plans.p2Desc">
+                  Pensado para empresas que buscan combinar pauta publicitaria activa, contenido estratégico y mejoras continuas en su web.
+                </p>
+                <p class="plan-scope-note" data-i18n="plans.scopeNote">Modalidad: Presupuesto a medida · Consultar</p>
+                <hr class="plan-divider" />
+                <ul class="plan-list" data-dc-anim="list-stagger" data-dc-delay="220">
+                  <li>
+                    <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                    <span data-i18n="plans.p2B1">Todo lo incluido en el Plan Impulso Digital.</span>
+                  </li>
+                  <li>
+                    <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                    <span data-i18n="plans.p2B2">Campañas simultáneas en Meta Ads y Google Ads.</span>
+                  </li>
+                  <li>
+                    <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                    <span data-i18n="plans.p2B3">Calendario mensual de contenidos y guiones.</span>
+                  </li>
+                  <li>
+                    <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                    <span data-i18n="plans.p2B4">Optimización continua de landing page y embudo.</span>
+                  </li>
+                  <li>
+                    <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                    <span data-i18n="plans.p2B5">Reunión quincenal de seguimiento y ajustes.</span>
+                  </li>
+                </ul>
+                <div class="mt-auto">
+                  <a
+                    href="https://wa.me/5492634383190?text=Hola%20DIVCODE%2C%20quiero%20consultar%20por%20el%20Plan%20Crecimiento%20360."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-neon w-100 js-wa-link"
+                    data-wa-msg="Hola DIVCODE, quiero consultar por el Plan Crecimiento 360."
+                    data-i18n-wa="wa.plan2"
+                  >
+                    <span data-i18n="plans.cta">QUIERO ESTE PLAN</span>
+                    <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </article>
+            </div>
+
+            <!-- PLAN 3: Tarjeta Oscura Neutra -->
+            <div class="col-lg-4" data-dc-anim="card-rise" data-dc-delay="240">
+              <article class="plan-card plan-card--dark">
+                <span class="plan-kicker" data-i18n="plans.p3Kicker">Escala empresarial</span>
+                <h3 class="plan-title" data-i18n="plans.p3Title">Plan Escala &amp; Performance</h3>
+                <p class="plan-desc" data-i18n="plans.p3Desc">
+                  Para marcas y tiendas online que necesitan volumen constante, medición avanzada de conversiones y equipo dedicado.
+                </p>
+                <p class="plan-scope-note" data-i18n="plans.scopeNote">Modalidad: Presupuesto a medida · Consultar</p>
+                <hr class="plan-divider" />
+                <ul class="plan-list" data-dc-anim="list-stagger" data-dc-delay="300">
+                  <li>
+                    <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                    <span data-i18n="plans.p3B1">Estrategia omnicanal completa y testeo A/B continuo.</span>
+                  </li>
+                  <li>
+                    <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                    <span data-i18n="plans.p3B2">Configuración avanzada de píxel, API y analítica.</span>
+                  </li>
+                  <li>
+                    <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                    <span data-i18n="plans.p3B3">Mantenimiento evolutivo de web o tienda online.</span>
+                  </li>
+                  <li>
+                    <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                    <span data-i18n="plans.p3B4">Automatización de captación y seguimiento de leads.</span>
+                  </li>
+                  <li>
+                    <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                    <span data-i18n="plans.p3B5">Tablero de métricas en tiempo real y soporte prioritario.</span>
+                  </li>
+                </ul>
+                <div class="mt-auto">
+                  <a
+                    href="https://wa.me/5492634383190?text=Hola%20DIVCODE%2C%20quiero%20consultar%20por%20el%20Plan%20Escala%20y%20Performance."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-neon w-100 js-wa-link"
+                    data-wa-msg="Hola DIVCODE, quiero consultar por el Plan Escala y Performance."
+                    data-i18n-wa="wa.plan3"
+                  >
+                    <span data-i18n="plans.cta">QUIERO ESTE PLAN</span>
+                    <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           6b. TESTIMONIOS DE CLIENTES SATISFECHOS (7 TESTIMONIOS · 3 VISIBLES)
+      ====================================================================== -->
+      <section id="testimonios" class="section-light-muted border-top border-bottom">
+        <div class="container">
+          <div class="row mb-4 pb-2">
+            <div class="col-lg-8">
+              <p class="section-kicker-light dc-kicker-reveal mb-2" data-i18n="testimonials.kicker">Testimonios reales</p>
+              <h2 class="section-heading dc-title-reveal mb-2" data-i18n="testimonials.title">Clientes en Argentina que ya confían en DIVCODE</h2>
+              <p class="body-copy dc-muted-alt mb-0" data-i18n="testimonials.subtitle" data-dc-anim="fade-up-blur" data-dc-delay="100">
+                Empresas y emprendimientos que potenciaron su presencia digital y sus consultas comerciales junto a nuestro equipo.
+              </p>
+            </div>
+          </div>
+
+          <div
+            id="testimonialsCarousel"
+            class="carousel slide"
+            role="region"
+            aria-roledescription="carousel"
+            aria-label="Testimonios de clientes satisfechos"
+            data-i18n-aria="testimonials.carouselAria"
+            data-dc-anim="zoom-fade"
+            data-dc-delay="120"
+          >
+            <div class="testimonials-viewport">
+              <div class="testimonials-track" id="testimonialsTrack">
+                <!-- Testimonio 1 -->
+                <div class="testimonial-slide">
+                  <figure class="testimonial-card mb-0">
+                    <div class="mb-3">
+                      <span class="testimonial-quote-icon" aria-hidden="true">
+                        <i class="bi bi-quote"></i>
+                      </span>
+                    </div>
+                    <blockquote class="testimonial-quote-text" data-i18n="testimonials.q1Body">
+                      “Rediseñamos nuestra landing page con DIVCODE y en el primer mes duplicamos las consultas reales por WhatsApp. Lo que más valoramos es la claridad técnica y el seguimiento constante.”
+                    </blockquote>
+                    <figcaption class="testimonial-author-row">
+                      <span class="testimonial-avatar">
+                        <span class="testimonial-avatar__fallback" aria-hidden="true">MQ</span>
+                        <img
+                          src="/src/assets/images/client_martin_quiroga_1795531488908.jpg"
+                          alt="Foto de perfil de Martín Quiroga, Director comercial en Bodega & Almacén del Valle"
+                          data-i18n-alt="testimonials.q1AvatarAlt"
+                          class="testimonial-avatar__img"
+                          width="1024"
+                          height="1024"
+                          referrerPolicy="no-referrer"
+                          loading="lazy"
+                          decoding="async"
+                          fetchpriority="low"
+                          onerror="this.style.display='none'"
+                        />
+                      </span>
+                      <div>
+                        <div class="testimonial-author" data-i18n="testimonials.q1Name">Martín Quiroga</div>
+                        <div class="testimonial-role" data-i18n="testimonials.q1Role">Director comercial · Bodega &amp; Almacén del Valle (Mendoza)</div>
+                      </div>
+                    </figcaption>
+                  </figure>
+                </div>
+
+                <!-- Testimonio 2 -->
+                <div class="testimonial-slide">
+                  <figure class="testimonial-card mb-0">
+                    <div class="mb-3">
+                      <span class="testimonial-quote-icon" aria-hidden="true">
+                        <i class="bi bi-quote"></i>
+                      </span>
+                    </div>
+                    <blockquote class="testimonial-quote-text" data-i18n="testimonials.q2Body">
+                      “Necesitábamos una web institucional seria que explicara nuestros servicios sin vueltas. Entendieron el rubro desde la primera reunión y cumplieron cada plazo acordado.”
+                    </blockquote>
+                    <figcaption class="testimonial-author-row">
+                      <span class="testimonial-avatar">
+                        <span class="testimonial-avatar__fallback" aria-hidden="true">CP</span>
+                        <img
+                          src="/src/assets/images/client_carolina_pereyra_1795531487666.jpg"
+                          alt="Foto de perfil de Carolina Pereyra, Socia fundadora en Estudio Contable Pereyra & Asoc."
+                          data-i18n-alt="testimonials.q2AvatarAlt"
+                          class="testimonial-avatar__img"
+                          width="1024"
+                          height="1024"
+                          referrerPolicy="no-referrer"
+                          loading="lazy"
+                          decoding="async"
+                          fetchpriority="low"
+                          onerror="this.style.display='none'"
+                        />
+                      </span>
+                      <div>
+                        <div class="testimonial-author" data-i18n="testimonials.q2Name">Carolina Pereyra</div>
+                        <div class="testimonial-role" data-i18n="testimonials.q2Role">Socia fundadora · Estudio Contable Pereyra &amp; Asoc.</div>
+                      </div>
+                    </figcaption>
+                  </figure>
+                </div>
+
+                <!-- Testimonio 3 -->
+                <div class="testimonial-slide">
+                  <figure class="testimonial-card mb-0">
+                    <div class="mb-3">
+                      <span class="testimonial-quote-icon" aria-hidden="true">
+                        <i class="bi bi-quote"></i>
+                      </span>
+                    </div>
+                    <blockquote class="testimonial-quote-text" data-i18n="testimonials.q3Body">
+                      “Pasamos de vender solo por Instagram a tener nuestra tienda online funcionando las 24 horas, con pagos integrados y campañas ordenadas. Hoy es nuestro canal principal de ventas.”
+                    </blockquote>
+                    <figcaption class="testimonial-author-row">
+                      <span class="testimonial-avatar">
+                        <span class="testimonial-avatar__fallback" aria-hidden="true">LB</span>
+                        <img
+                          src="/src/assets/images/client_lucas_benitez_1795531490243.jpg"
+                          alt="Foto de perfil de Lucas Benítez, Co-fundador de Nexo Equipamiento Deportivo"
+                          data-i18n-alt="testimonials.q3AvatarAlt"
+                          class="testimonial-avatar__img"
+                          width="1024"
+                          height="1024"
+                          referrerPolicy="no-referrer"
+                          loading="lazy"
+                          decoding="async"
+                          fetchpriority="low"
+                          onerror="this.style.display='none'"
+                        />
+                      </span>
+                      <div>
+                        <div class="testimonial-author" data-i18n="testimonials.q3Name">Lucas Benítez</div>
+                        <div class="testimonial-role" data-i18n="testimonials.q3Role">Co-fundador · Nexo Equipamiento Deportivo</div>
+                      </div>
+                    </figcaption>
+                  </figure>
+                </div>
+
+                <!-- Testimonio 4 -->
+                <div class="testimonial-slide">
+                  <figure class="testimonial-card mb-0">
+                    <div class="mb-3">
+                      <span class="testimonial-quote-icon" aria-hidden="true">
+                        <i class="bi bi-quote"></i>
+                      </span>
+                    </div>
+                    <blockquote class="testimonial-quote-text" data-i18n="testimonials.q4Body">
+                      “Con el plan de marketing digital dejamos de invertir a ciegas. Cada mes sabemos exactamente qué campañas generan pacientes y qué se optimiza para seguir creciendo.”
+                    </blockquote>
+                    <figcaption class="testimonial-author-row">
+                      <span class="testimonial-avatar">
+                        <span class="testimonial-avatar__fallback" aria-hidden="true">VS</span>
+                        <img
+                          src="/src/assets/images/client_valeria_sosa_1795531490780.jpg"
+                          alt="Foto de perfil de Valeria Sosa, Gerente general en Clínica Odontológica Sarmiento"
+                          data-i18n-alt="testimonials.q4AvatarAlt"
+                          class="testimonial-avatar__img"
+                          width="1024"
+                          height="1024"
+                          referrerPolicy="no-referrer"
+                          loading="lazy"
+                          decoding="async"
+                          fetchpriority="low"
+                          onerror="this.style.display='none'"
+                        />
+                      </span>
+                      <div>
+                        <div class="testimonial-author" data-i18n="testimonials.q4Name">Valeria Sosa</div>
+                        <div class="testimonial-role" data-i18n="testimonials.q4Role">Gerente general · Clínica Odontológica Sarmiento</div>
+                      </div>
+                    </figcaption>
+                  </figure>
+                </div>
+
+                <!-- Testimonio 5 -->
+                <div class="testimonial-slide">
+                  <figure class="testimonial-card mb-0">
+                    <div class="mb-3">
+                      <span class="testimonial-quote-icon" aria-hidden="true">
+                        <i class="bi bi-quote"></i>
+                      </span>
+                    </div>
+                    <blockquote class="testimonial-quote-text" data-i18n="testimonials.q5Body">
+                      “La nueva web carga al instante desde el celular y cada propiedad deriva directo a WhatsApp con la ficha lista. Mejoramos muchísimo la calidad de las consultas.”
+                    </blockquote>
+                    <figcaption class="testimonial-author-row">
+                      <span class="testimonial-avatar">
+                        <span class="testimonial-avatar__fallback" aria-hidden="true">FM</span>
+                        <img
+                          src="/src/assets/images/client_federico_morales_1795531491130.jpg"
+                          alt="Foto de perfil de Federico Morales, Titular de Morales Propiedades Mendoza"
+                          data-i18n-alt="testimonials.q5AvatarAlt"
+                          class="testimonial-avatar__img"
+                          width="1024"
+                          height="1024"
+                          referrerPolicy="no-referrer"
+                          loading="lazy"
+                          decoding="async"
+                          fetchpriority="low"
+                          onerror="this.style.display='none'"
+                        />
+                      </span>
+                      <div>
+                        <div class="testimonial-author" data-i18n="testimonials.q5Name">Federico Morales</div>
+                        <div class="testimonial-role" data-i18n="testimonials.q5Role">Titular · Morales Propiedades Mendoza</div>
+                      </div>
+                    </figcaption>
+                  </figure>
+                </div>
+
+                <!-- Testimonio 6 -->
+                <div class="testimonial-slide">
+                  <figure class="testimonial-card mb-0">
+                    <div class="mb-3">
+                      <span class="testimonial-quote-icon" aria-hidden="true">
+                        <i class="bi bi-quote"></i>
+                      </span>
+                    </div>
+                    <blockquote class="testimonial-quote-text" data-i18n="testimonials.q6Body">
+                      “Nos acompañaron en todo el lanzamiento de nuestro e-commerce y la pauta en Meta Ads. La tienda es súper simple de administrar y las ventas crecieron desde la primera semana.”
+                    </blockquote>
+                    <figcaption class="testimonial-author-row">
+                      <span class="testimonial-avatar">
+                        <span class="testimonial-avatar__fallback" aria-hidden="true">JN</span>
+                        <img
+                          src="/src/assets/images/client_julieta_navarro_1795531492057.jpg"
+                          alt="Foto de perfil de Julieta Navarro, Fundadora de Tierra Alta Cosmética Natural"
+                          data-i18n-alt="testimonials.q6AvatarAlt"
+                          class="testimonial-avatar__img"
+                          width="1024"
+                          height="1024"
+                          referrerPolicy="no-referrer"
+                          loading="lazy"
+                          decoding="async"
+                          fetchpriority="low"
+                          onerror="this.style.display='none'"
+                        />
+                      </span>
+                      <div>
+                        <div class="testimonial-author" data-i18n="testimonials.q6Name">Julieta Navarro</div>
+                        <div class="testimonial-role" data-i18n="testimonials.q6Role">Fundadora · Tierra Alta Cosmética Natural</div>
+                      </div>
+                    </figcaption>
+                  </figure>
+                </div>
+
+                <!-- Testimonio 7 -->
+                <div class="testimonial-slide">
+                  <figure class="testimonial-card mb-0">
+                    <div class="mb-3">
+                      <span class="testimonial-quote-icon" aria-hidden="true">
+                        <i class="bi bi-quote"></i>
+                      </span>
+                    </div>
+                    <blockquote class="testimonial-quote-text" data-i18n="testimonials.q7Body">
+                      “Valoramos la transparencia total del proceso: siempre supimos en qué etapa estaba la web y recibimos métricas claras para tomar decisiones comerciales con datos reales.”
+                    </blockquote>
+                    <figcaption class="testimonial-author-row">
+                      <span class="testimonial-avatar">
+                        <span class="testimonial-avatar__fallback" aria-hidden="true">ER</span>
+                        <img
+                          src="/src/assets/images/client_esteban_rivarola_1795531492114.jpg"
+                          alt="Foto de perfil de Esteban Rivarola, Socio gerente de Ingeniería & Servicios Cuyo"
+                          data-i18n-alt="testimonials.q7AvatarAlt"
+                          class="testimonial-avatar__img"
+                          width="1024"
+                          height="1024"
+                          referrerPolicy="no-referrer"
+                          loading="lazy"
+                          decoding="async"
+                          fetchpriority="low"
+                          onerror="this.style.display='none'"
+                        />
+                      </span>
+                      <div>
+                        <div class="testimonial-author" data-i18n="testimonials.q7Name">Esteban Rivarola</div>
+                        <div class="testimonial-role" data-i18n="testimonials.q7Role">Socio gerente · Ingeniería &amp; Servicios Cuyo</div>
+                      </div>
+                    </figcaption>
+                  </figure>
+                </div>
+              </div>
+            </div>
+
+            <!-- Indicadores y controles del carrusel -->
+            <div class="testimonial-controls-bar">
+              <div class="testimonial-indicators" id="testimonialsIndicators">
+                <button type="button" class="testimonial-indicator-btn is-active" data-slide-index="0" aria-current="true" aria-label="Testimonio 1" data-i18n-aria="testimonials.slide1Aria"></button>
+                <button type="button" class="testimonial-indicator-btn" data-slide-index="1" aria-label="Testimonio 2" data-i18n-aria="testimonials.slide2Aria"></button>
+                <button type="button" class="testimonial-indicator-btn" data-slide-index="2" aria-label="Testimonio 3" data-i18n-aria="testimonials.slide3Aria"></button>
+                <button type="button" class="testimonial-indicator-btn" data-slide-index="3" aria-label="Testimonio 4" data-i18n-aria="testimonials.slide4Aria"></button>
+                <button type="button" class="testimonial-indicator-btn" data-slide-index="4" aria-label="Testimonio 5" data-i18n-aria="testimonials.slide5Aria"></button>
+                <button type="button" class="testimonial-indicator-btn" data-slide-index="5" aria-label="Testimonio 6" data-i18n-aria="testimonials.slide6Aria"></button>
+                <button type="button" class="testimonial-indicator-btn" data-slide-index="6" aria-label="Testimonio 7" data-i18n-aria="testimonials.slide7Aria"></button>
+              </div>
+
+              <div class="d-flex align-items-center gap-2">
+                <button
+                  type="button"
+                  class="testimonial-nav-btn"
+                  id="testimonialsPrevBtn"
+                  aria-label="Testimonio anterior"
+                  data-i18n-aria="testimonials.prevAria"
+                >
+                  <i class="bi bi-arrow-left" aria-hidden="true"></i>
+                </button>
+                <button
+                  type="button"
+                  class="testimonial-nav-btn"
+                  id="testimonialsNextBtn"
+                  aria-label="Siguiente testimonio"
+                  data-i18n-aria="testimonials.nextAria"
+                >
+                  <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           7. PREGUNTAS FRECUENTES (FAQ - ACORDEÓN EN 2 COLUMNAS)
+      ====================================================================== -->
+      <section id="faq" class="section-light">
+        <div class="container">
+          <div class="row mb-5">
+            <div class="col-lg-8">
+              <p class="section-kicker-light dc-kicker-reveal mb-2" data-i18n="faq.kicker">Dudas habituales</p>
+              <h2 class="section-heading dc-title-reveal mb-2" data-i18n="faq.title">Preguntas frecuentes sobre desarrollo web y marketing digital</h2>
+              <p class="body-copy dc-muted-alt mb-0" data-i18n="faq.subtitle" data-dc-anim="fade-up-blur" data-dc-delay="100">
+                Respuestas claras sobre plazos, modalidad de trabajo, presupuestos y soporte continuo.
+              </p>
+            </div>
+          </div>
+
+          <div class="row g-4 accordion-divcode">
+            <!-- Columna izquierda FAQ -->
+            <div class="col-md-6">
+              <div class="accordion" id="faqColLeft">
+                <div class="accordion-item" data-dc-anim="fade-right" data-dc-delay="0">
+                  <h3 class="accordion-header">
+                    <button
+                      class="accordion-button"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faqItem1"
+                      aria-expanded="true"
+                      aria-controls="faqItem1"
+                      data-i18n="faq.q1"
+                    >
+                      ¿Cuánto tiempo demora el desarrollo de un sitio web?
+                    </button>
+                  </h3>
+                  <div id="faqItem1" class="accordion-collapse collapse show" data-bs-parent="#faqColLeft">
+                    <div class="accordion-body" data-i18n="faq.a1">
+                      Una landing page suele estar lista entre 10 y 15 días hábiles una vez definido el contenido. Una web institucional o tienda online demora entre 3 y 5 semanas según las integraciones requeridas.
+                    </div>
+                  </div>
+                </div>
+
+                <div class="accordion-item" data-dc-anim="fade-right" data-dc-delay="90">
+                  <h3 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faqItem2"
+                      aria-expanded="false"
+                      aria-controls="faqItem2"
+                      data-i18n="faq.q2"
+                    >
+                      ¿Cómo se definen los precios de los planes y sitios web?
+                    </button>
+                  </h3>
+                  <div id="faqItem2" class="accordion-collapse collapse" data-bs-parent="#faqColLeft">
+                    <div class="accordion-body" data-i18n="faq.a2">
+                      Trabajamos con presupuestos personalizados según el alcance real de tu negocio. Después de una breve charla por WhatsApp te enviamos una propuesta detallada, clara y sin costos ocultos.
+                    </div>
+                  </div>
+                </div>
+
+                <div class="accordion-item" data-dc-anim="fade-right" data-dc-delay="180">
+                  <h3 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faqItem3"
+                      aria-expanded="false"
+                      aria-controls="faqItem3"
+                      data-i18n="faq.q3"
+                    >
+                      ¿Trabajan solo con empresas de Mendoza?
+                    </button>
+                  </h3>
+                  <div id="faqItem3" class="accordion-collapse collapse" data-bs-parent="#faqColLeft">
+                    <div class="accordion-body" data-i18n="faq.a3">
+                      Nuestra base está en Mendoza, Argentina, pero acompañamos a clientes de todo el país y el exterior con reuniones virtuales, seguimiento ágil y comunicación directa.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Columna derecha FAQ -->
+            <div class="col-md-6">
+              <div class="accordion" id="faqColRight">
+                <div class="accordion-item" data-dc-anim="fade-left" data-dc-delay="60">
+                  <h3 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faqItem4"
+                      aria-expanded="false"
+                      aria-controls="faqItem4"
+                      data-i18n="faq.q4"
+                    >
+                      ¿La inversión en pauta publicitaria está incluida en los planes?
+                    </button>
+                  </h3>
+                  <div id="faqItem4" class="accordion-collapse collapse" data-bs-parent="#faqColRight">
+                    <div class="accordion-body" data-i18n="faq.a4">
+                      No. El presupuesto publicitario que se abona directamente a Meta Ads o Google Ads se define aparte según tus metas y se paga directo desde tu cuenta publicitaria para total transparencia.
+                    </div>
+                  </div>
+                </div>
+
+                <div class="accordion-item" data-dc-anim="fade-left" data-dc-delay="150">
+                  <h3 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faqItem5"
+                      aria-expanded="false"
+                      aria-controls="faqItem5"
+                      data-i18n="faq.q5"
+                    >
+                      ¿Qué pasa después de lanzar la web? ¿Incluye soporte?
+                    </button>
+                  </h3>
+                  <div id="faqItem5" class="accordion-collapse collapse" data-bs-parent="#faqColRight">
+                    <div class="accordion-body" data-i18n="faq.a5">
+                      Sí. Entregamos tu sitio funcionando con capacitación para que puedas gestionarlo y ofrecemos planes de soporte técnico, actualizaciones y optimización continua.
+                    </div>
+                  </div>
+                </div>
+
+                <div class="accordion-item" data-dc-anim="fade-left" data-dc-delay="240">
+                  <h3 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faqItem6"
+                      aria-expanded="false"
+                      aria-controls="faqItem6"
+                      data-i18n="faq.q6"
+                    >
+                      ¿Puedo contratar solo el desarrollo web o solo marketing?
+                    </button>
+                  </h3>
+                  <div id="faqItem6" class="accordion-collapse collapse" data-bs-parent="#faqColRight">
+                    <div class="accordion-body" data-i18n="faq.a6">
+                      Por supuesto. Podés iniciar con tu sitio web a medida y sumar marketing digital más adelante, o viceversa, si ya contás con una web que convierte bien.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           8. CIERRE / CTA FINAL
+      ====================================================================== -->
+      <section id="contacto" class="section-dark pb-4">
+        <div class="container">
+          <div class="closing-cta-box" data-dc-anim="zoom-fade" data-dc-delay="40">
+            <div class="row align-items-center justify-content-between gy-4">
+              <div class="col-lg-8">
+                <p class="hero-kicker dc-kicker-reveal mb-2" data-i18n="closing.kicker">Comencemos hoy</p>
+                <h2 class="section-heading dc-title-reveal dc-heading-primary mb-3" data-i18n="closing.title">
+                  Impulsá tu web y marketing digital con un mensaje
+                </h2>
+                <p class="lead-copy mb-0 dc-muted-primary" data-i18n="closing.subtitle" data-dc-anim="fade-up-blur" data-dc-delay="120">
+                  Contanos brevemente qué vendés y qué objetivo querés alcanzar. Te respondemos con una propuesta clara para tu web o estrategia de marketing.
+                </p>
+              </div>
+              <div class="col-lg-auto" data-dc-anim="fade-left" data-dc-delay="180">
+                <a
+                  href="https://wa.me/5492634383190?text=Hola%20DIVCODE%2C%20vi%20su%20web%20y%20quiero%20empezar%20a%20potenciar%20mi%20negocio."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-neon px-4 py-3 w-100 w-lg-auto js-wa-link"
+                  data-wa-msg="Hola DIVCODE, vi su web y quiero empezar a potenciar mi negocio."
+                  data-i18n-wa="wa.closing"
+                >
+                  <i class="bi bi-whatsapp fs-5" aria-hidden="true"></i>
+                  <span data-i18n="closing.cta">Escribinos por WhatsApp</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =====================================================================
+         FOOTER LIMPIO (MENDOZA - ARGENTINA)
+    ====================================================================== -->
+    <footer class="footer-divcode">
+      <div class="container">
+        <h2 class="visually-hidden" data-i18n="footer.srHeading">Información, navegación y contacto de DIVCODE</h2>
+        <div class="row gy-4 justify-content-between align-items-start pb-4">
+          <div class="col-lg-4" data-dc-anim="fade-up" data-dc-delay="0">
+            <a
+              class="navbar-brand-divcode mb-3"
+              href="#inicio"
+              aria-label="DIVCODE - Volver arriba"
+              data-i18n-aria="footer.brandAria"
+              data-dc-anim="image-reveal"
+              data-dc-delay="40"
+            >
+              <img
+                src="/assets/aistudio/divcode-logo_41ca1d5f.png"
+                alt="Logo de DIVCODE, agencia de desarrollo web y marketing digital en Mendoza, Argentina"
+                data-i18n-alt="footer.logoAlt"
+                class="brand-logo-img brand-logo-img--footer"
+                width="290"
+                height="42"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+            <p class="small mb-2 footer-desc" data-i18n="footer.desc">
+              Agencia de desarrollo web y marketing digital orientada a conversión y crecimiento comercial.
+            </p>
+            <p class="small fw-semibold dc-heading-primary mb-0">
+              <i class="bi bi-geo-alt me-1 footer-geo-icon" aria-hidden="true"></i>
+              Mendoza - Argentina
+            </p>
+          </div>
+
+          <div class="col-6 col-md-3 col-lg-2" data-dc-anim="fade-up" data-dc-delay="80">
+            <h3 class="h6 fw-bold dc-heading-primary mb-3" data-i18n="footer.sectionsTitle">Secciones</h3>
+            <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+              <li><a href="#inicio" class="footer-link" data-i18n="nav.home">Inicio</a></li>
+              <li><a href="#nosotros" class="footer-link" data-i18n="nav.about">Nosotros</a></li>
+              <li><a href="#soluciones" class="footer-link" data-i18n="nav.solutions">Soluciones Web</a></li>
+              <li><a href="#marketing" class="footer-link" data-i18n="nav.marketing">Marketing Digital</a></li>
+              <li><a href="#planes" class="footer-link" data-i18n="nav.plans">Planes de Marketing</a></li>
+              <li><a href="#faq" class="footer-link" data-i18n="nav.faq">Preguntas Frecuentes</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3" data-dc-anim="fade-up" data-dc-delay="160">
+            <h3 class="h6 fw-bold dc-heading-primary mb-3" data-i18n="footer.legalTitle">Legales y contacto</h3>
+            <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+
+              <li>
+                <button
+                  type="button"
+                  class="btn btn-link p-0 footer-link text-start"
+                  data-bs-toggle="modal"
+                  data-bs-target="#legalModal"
+                  data-i18n="footer.terms"
+                >
+                  Términos y privacidad
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-md-5 col-lg-auto" data-dc-anim="fade-up" data-dc-delay="240">
+            <h3 class="h6 fw-bold dc-heading-primary mb-3" data-i18n="footer.socialTitle">Redes sociales</h3>
+            <div class="d-flex gap-2">
+              <a
+                href="https://instagram.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-social-btn"
+                aria-label="Instagram de DIVCODE"
+              >
+                <i class="bi bi-instagram" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://linkedin.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-social-btn"
+                aria-label="LinkedIn de DIVCODE"
+              >
+                <i class="bi bi-linkedin" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://wa.me/5492634383190?text=Hola%20DIVCODE%2C%20quiero%20hacer%20una%20consulta."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-social-btn js-wa-link"
+                data-wa-msg="Hola DIVCODE, quiero hacer una consulta."
+                data-i18n-wa="wa.footer"
+                aria-label="WhatsApp de DIVCODE"
+              >
+                <i class="bi bi-whatsapp" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="border-top pt-3 d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 small footer-bottom-bar" data-dc-anim="fade-up" data-dc-delay="100">
+          <span>&copy; <span id="currentYear">2026</span> DIVCODE. <span data-i18n="footer.rights">Todos los derechos reservados.</span></span>
+          <span>Mendoza, Argentina</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal limpio de Términos y Privacidad -->
+    <div class="modal fade" id="legalModal" tabindex="-1" aria-labelledby="legalModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content modal-content-divcode">
+          <div class="modal-header">
+            <h2 class="modal-title h5 fw-bold" id="legalModalLabel" data-i18n="modal.title">Términos y Política de Privacidad</h2>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Cerrar"
+              data-i18n-aria="modal.closeAria"
+            ></button>
+          </div>
+          <div class="modal-body small">
+            <p>
+              <strong>DIVCODE</strong>
+              <span data-i18n="modal.p1">(Mendoza, Argentina) utiliza los canales de contacto proporcionados únicamente para responder consultas comerciales, elaborar presupuestos a medida y brindar soporte a clientes activos.</span>
+            </p>
+            <p class="mb-0">
+              <span data-i18n="modal.p2">No compartimos ni comercializamos datos personales con terceros. Para consultas sobre tus datos podés escribirnos a</span>
+              <strong>hola@divcode.com.ar</strong>.
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn-neon py-2 px-3" data-bs-dismiss="modal" data-i18n="modal.btn">Entendido</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Botón flotante persistente de WhatsApp con tooltip sutil (esquina inferior derecha) -->
+    <div class="wa-floating-wrap" id="waFloatingWrap">
+      <div class="wa-floating-tooltip" id="waFloatingTooltip" role="status" aria-live="polite">
+        <a
+          href="https://wa.me/5492634383190?text=Hola%20DIVCODE%2C%20quiero%20hacer%20una%20consulta%20por%20WhatsApp."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="wa-floating-tooltip__link js-wa-link"
+          data-wa-msg="Hola DIVCODE, quiero hacer una consulta por WhatsApp."
+          data-i18n-wa="wa.floatingTooltip"
+        >
+          <span class="wa-floating-tooltip__dot" aria-hidden="true"></span>
+          <span data-i18n="wa.tooltip">¿Charlamos sobre tu web?</span>
+        </a>
+        <button
+          type="button"
+          class="wa-floating-tooltip__close"
+          id="waTooltipClose"
+          aria-label="Cerrar mensaje de WhatsApp"
+          data-i18n-aria="wa.tooltipCloseAria"
+        >
+          <i class="bi bi-x" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <a
+        href="https://wa.me/5492634383190?text=Hola%20DIVCODE%2C%20quiero%20hacer%20una%20consulta%20por%20WhatsApp."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="wa-floating-btn js-wa-link"
+        id="waFloatingBtn"
+        data-wa-msg="Hola DIVCODE, quiero hacer una consulta por WhatsApp."
+        data-i18n-wa="wa.floating"
+        aria-label="Chatear con DIVCODE por WhatsApp"
+        data-i18n-aria="wa.floatingAria"
+      >
+        <span class="wa-floating-btn__label" aria-hidden="true">¿Consultas?</span>
+        <i class="bi bi-whatsapp" aria-hidden="true"></i>
+      </a>
+    </div>
+
+    <!-- =====================================================================
+         BOOTSTRAP 5.3 BUNDLE JS & D3.JS v7 (VÍA CDN)
+    ====================================================================== -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js" crossorigin="anonymous"></script>
+
+    <!-- =====================================================================
+         CONFIGURACIÓN DE WHATSAPP, MENÚ MÓVIL Y ANIMACIONES SCROLL COMBINADAS
+         Cambiá el número en WHATSAPP_NUMBER (código país + área + número, sin +)
+         y todos los botones de la página se actualizarán automáticamente.
+    ====================================================================== -->
+    <script>
+      (function () {
+        // Editá aquí tu número oficial de WhatsApp (ej: 5492615551234 para Mendoza)
+        const WHATSAPP_NUMBER = '5492634383190';
+        const LANG_STORAGE_KEY = 'divcode-lang';
+
+        // Diccionario bilingüe completo (Español / Inglés)
+        const TRANSLATIONS = {
+          es: {
+            'meta.title': 'DIVCODE | Desarrollo Web y Marketing Digital en Mendoza',
+            'meta.description': 'Creamos sitios web, tiendas online y estrategias de marketing digital que convierten visitas en clientes. Consultá con nuestra agencia en Mendoza.',
+            'meta.ogLocale': 'es_AR',
+            'meta.imageAlt': 'DIVCODE - Desarrollo Web y Marketing Digital en Mendoza: más de 40 proyectos completados y 30 clientes satisfechos',
+            'nav.brandAria': 'DIVCODE - Ir al inicio',
+            'nav.logoAlt': 'Logo de DIVCODE, agencia de desarrollo web y marketing digital',
+            'nav.langSwitchAria': 'Selector de idioma',
+            'nav.togglerAria': 'Abrir menú de navegación',
+            'nav.home': 'Inicio',
+            'nav.about': 'Nosotros',
+            'nav.solutions': 'Soluciones Web',
+            'nav.marketing': 'Marketing Digital',
+            'nav.plans': 'Planes de Marketing',
+            'nav.faq': 'Preguntas Frecuentes',
+            'nav.cta': 'Hablemos',
+            'hero.kicker': 'Desarrollo Web y Marketing Digital',
+            'hero.titlePrefix': 'Creamos sitios web y marketing digital que',
+            'hero.titleAccent': 'convierten visitas en clientes',
+            'hero.lead': 'Diseñamos experiencias digitales claras, rápidas y pensadas para generar consultas reales, ventas sostenidas y presencia profesional para tu negocio.',
+            'hero.cta': 'QUIERO MI WEB',
+            'hero.secondaryLink': 'Ver soluciones web',
+            'hero.visualAria': 'DIVCODE: más de 40 proyectos completados y más de 30 clientes satisfechos',
+            'hero.portadaAlt': 'Portada de DIVCODE: desarrollo web y marketing digital con más de 40 proyectos completados y más de 30 clientes satisfechos',
+            'about.kicker': 'Sobre nosotros',
+            'about.title': 'Agencia digital en Argentina: detrás de cada proyecto hay personas',
+            'about.body': 'Somos un equipo multidisciplinario de Mendoza apasionado por la tecnología, el diseño y los negocios reales. Escuchamos tus objetivos, analizamos tu mercado y construimos herramientas digitales con criterio humano, comunicación directa y foco en resultados medibles.',
+            'about.socialLabel': 'Conectá con el equipo',
+            'about.emailAria': 'Enviar correo a DIVCODE',
+            'process.title': 'Flujo de trabajo: Desarrollo Web y Estrategia Digital',
+            'process.subtitle': 'Cinco etapas ordenadas para pasar de la idea inicial a un canal de ventas activo.',
+            'process.badge': 'Proceso completo de punta a punta',
+            'process.step1Title': 'Diagnóstico',
+            'process.step1Body': 'Analizamos tu negocio, competencia y propuesta de valor para definir objetivos concretos.',
+            'process.step2Title': 'Medir',
+            'process.step2Body': 'Definimos métricas clave, eventos de conversión e indicadores reales antes de construir.',
+            'process.step3Title': 'Desarrollo Web',
+            'process.step3Body': 'Diseñamos y programamos un sitio rápido, claro y optimizado para celulares y buscadores.',
+            'process.step4Title': 'Estrategia Digital',
+            'process.step4Body': 'Activamos campañas, contenidos y embudos alineados para atraer tráfico calificado.',
+            'process.step5Title': 'Lanzamiento',
+            'process.step5Body': 'Publicamos, medimos el rendimiento inicial y acompañamos la evolución de tu proyecto.',
+            'pillars.kicker': 'Nuestros pilares',
+            'pillars.title': 'Por qué elegir nuestra agencia de desarrollo web y marketing',
+            'pillars.subtitle': 'Combinamos criterio técnico y visión comercial para que cada inversión digital tenga sentido para tu empresa.',
+            'pillars.card1Title': 'Diseño web orientado a conversión y resultados',
+            'pillars.card1Body': 'No diseñamos páginas solo para cumplir. Cada sección, mensaje y botón está pensado para transformar visitas en consultas o ventas concretas.',
+            'pillars.card2Title': 'Optimización SEO y crecimiento digital continuo',
+            'pillars.card2Body': 'Tu negocio cambia y el mercado también. Medimos datos reales para optimizar campañas, mejorar conversiones y escalar lo que funciona.',
+            'pillars.card3Title': 'Transparencia en desarrollo y campañas digitales',
+            'pillars.card3Body': 'Sabés en todo momento en qué etapa está tu proyecto, qué entregables recibís y cuáles son los próximos pasos, sin letra chica ni tecnicismos vacíos.',
+            'testimonials.kicker': 'Testimonios reales',
+            'testimonials.title': 'Clientes en Argentina que ya confían en DIVCODE',
+            'testimonials.subtitle': 'Empresas y emprendimientos que potenciaron su presencia digital y sus consultas comerciales junto a nuestro equipo.',
+            'testimonials.carouselAria': 'Testimonios de clientes satisfechos',
+            'testimonials.prevAria': 'Testimonio anterior',
+            'testimonials.nextAria': 'Siguiente testimonio',
+            'testimonials.slide1Aria': 'Testimonio 1',
+            'testimonials.slide2Aria': 'Testimonio 2',
+            'testimonials.slide3Aria': 'Testimonio 3',
+            'testimonials.slide4Aria': 'Testimonio 4',
+            'testimonials.slide5Aria': 'Testimonio 5',
+            'testimonials.slide6Aria': 'Testimonio 6',
+            'testimonials.slide7Aria': 'Testimonio 7',
+            'testimonials.q1Body': '“Rediseñamos nuestra landing page con DIVCODE y en el primer mes duplicamos las consultas reales por WhatsApp. Lo que más valoramos es la claridad técnica y el seguimiento constante.”',
+            'testimonials.q1Name': 'Martín Quiroga',
+            'testimonials.q1Role': 'Director comercial · Bodega & Almacén del Valle (Mendoza)',
+            'testimonials.q2Body': '“Necesitábamos una web institucional seria que explicara nuestros servicios sin vueltas. Entendieron el rubro desde la primera reunión y cumplieron cada plazo acordado.”',
+            'testimonials.q2Name': 'Carolina Pereyra',
+            'testimonials.q2Role': 'Socia fundadora · Estudio Contable Pereyra & Asoc.',
+            'testimonials.q3Body': '“Pasamos de vender solo por Instagram a tener nuestra tienda online funcionando las 24 horas, con pagos integrados y campañas ordenadas. Hoy es nuestro canal principal de ventas.”',
+            'testimonials.q3Name': 'Lucas Benítez',
+            'testimonials.q3Role': 'Co-fundador · Nexo Equipamiento Deportivo',
+            'testimonials.q4Body': '“Con el plan de marketing digital dejamos de invertir a ciegas. Cada mes sabemos exactamente qué campañas generan pacientes y qué se optimiza para seguir creciendo.”',
+            'testimonials.q4Name': 'Valeria Sosa',
+            'testimonials.q4Role': 'Gerente general · Clínica Odontológica Sarmiento',
+            'testimonials.q5Body': '“La nueva web carga al instante desde el celular y cada propiedad deriva directo a WhatsApp con la ficha lista. Mejoramos muchísimo la calidad de las consultas.”',
+            'testimonials.q5Name': 'Federico Morales',
+            'testimonials.q5Role': 'Titular · Morales Propiedades Mendoza',
+            'testimonials.q6Body': '“Nos acompañaron en todo el lanzamiento de nuestro e-commerce y la pauta en Meta Ads. La tienda es súper simple de administrar y las ventas crecieron desde la primera semana.”',
+            'testimonials.q6Name': 'Julieta Navarro',
+            'testimonials.q6Role': 'Fundadora · Tierra Alta Cosmética Natural',
+            'testimonials.q7Body': '“Valoramos la transparencia total del proceso: siempre supimos en qué etapa estaba la web y recibimos métricas claras para tomar decisiones comerciales con datos reales.”',
+            'testimonials.q7Name': 'Esteban Rivarola',
+            'testimonials.q7Role': 'Socio gerente · Ingeniería & Servicios Cuyo',
+            'testimonials.q1AvatarAlt': 'Foto de perfil de Martín Quiroga, Director comercial en Bodega & Almacén del Valle',
+            'testimonials.q2AvatarAlt': 'Foto de perfil de Carolina Pereyra, Socia fundadora en Estudio Contable Pereyra & Asoc.',
+            'testimonials.q3AvatarAlt': 'Foto de perfil de Lucas Benítez, Co-fundador de Nexo Equipamiento Deportivo',
+            'testimonials.q4AvatarAlt': 'Foto de perfil de Valeria Sosa, Gerente general en Clínica Odontológica Sarmiento',
+            'testimonials.q5AvatarAlt': 'Foto de perfil de Federico Morales, Titular de Morales Propiedades Mendoza',
+            'testimonials.q6AvatarAlt': 'Foto de perfil de Julieta Navarro, Fundadora de Tierra Alta Cosmética Natural',
+            'testimonials.q7AvatarAlt': 'Foto de perfil de Esteban Rivarola, Socio gerente de Ingeniería & Servicios Cuyo',
+            'solutions.kicker': 'Desarrollo web',
+            'solutions.title': 'Soluciones de Desarrollo Web a medida',
+            'solutions.subtitle': 'Arquitectura limpia, carga veloz y diseño adaptado a cada etapa comercial de tu marca.',
+            'solutions.row1Title': 'Landing page de alta conversión',
+            'solutions.row1Alt': 'Laptop en blanco y negro mostrando una landing page orientada a conversión',
+            'solutions.row1Body': 'Página enfocada al 100% en una acción específica: captar leads, promocionar un servicio puntual o potenciar campañas de anuncios en Meta y Google.',
+            'solutions.row1Meta': 'Incluye estructura persuasiva · Integración directa a WhatsApp · Optimización mobile y velocidad.',
+            'solutions.row2Title': 'Web institucional y corporativa',
+            'solutions.row2Alt': 'Oficina corporativa en blanco y negro con monitor mostrando una web institucional',
+            'solutions.row2Body': 'Presencia digital sólida para empresas y estudios profesionales que necesitan transmitir trayectoria, ordenar sus servicios y generar confianza desde el primer clic.',
+            'solutions.row2Meta': 'Incluye múltiples secciones · SEO técnico base · Diseño corporativo escalable.',
+            'solutions.row3Title': 'Tienda online e-commerce',
+            'solutions.row3Alt': 'Tienda online e-commerce en blanco y negro en celular y laptop junto a paquete de envío',
+            'solutions.row3Body': 'E-commerce completo y autoadministrable para vender las 24 horas con catálogo organizado, medios de pago locales y envíos integrados.',
+            'solutions.row3Meta': 'Incluye gestión de stock · Pasarelas de pago argentinas · Experiencia de compra ágil.',
+            'solutions.note': '¿No sabés cuál formato se adapta mejor a tu negocio? Lo definimos juntos en una charla rápida.',
+            'solutions.cta': 'CONSULTAR SOLUCIÓN WEB',
+            'marketing.kicker': 'Marketing digital',
+            'marketing.title': 'Marketing digital integral: Meta Ads, Google Ads y SEO para crecer',
+            'marketing.subtitle': 'Alineamos contenido, pauta publicitaria y sitio web para que cada peso invertido trabaje en un mismo sistema de adquisición de clientes.',
+            'marketing.quote': '“Cada día sin una estrategia digital sólida son clientes que elegís dejarle a tu competencia.”',
+            'marketing.chartKicker': 'Proyección estimada · Plan integral',
+            'marketing.chartTitle': 'Crecimiento estimado de conversiones',
+            'marketing.chartMetric': '+215%',
+            'marketing.chartMetricSub': 'en 6 meses',
+            'marketing.chartAria': 'Gráfico de barras de crecimiento estimado de conversiones en 6 meses con plan integral de marketing',
+            'marketing.chartHint': 'Mes 6 · Sistema consolidado: tráfico orgánico SEO + campañas escaladas.',
+            'marketing.chartDisclaimer': 'Proyección ilustrativa basada en la combinación de web optimizada, pauta paga y SEO continuo.',
+            'plans.title': 'PLANES DE MARKETING DIGITAL',
+            'plans.subtitle': 'Propuestas sin precios fijos en tabla: armamos el presupuesto según el tamaño y las metas de tu empresa.',
+            'plans.scopeNote': 'Modalidad: Presupuesto a medida · Consultar',
+            'plans.cta': 'QUIERO ESTE PLAN',
+            'plans.p1Kicker': 'Más elegido · Impulso inicial',
+            'plans.p1Title': 'Plan Impulso Digital',
+            'plans.p1Desc': 'Ideal para comercios y servicios que quieren ordenar su presencia y empezar a recibir consultas constantes por WhatsApp.',
+            'plans.p1B1': 'Diagnóstico inicial de marca y canales digitales.',
+            'plans.p1B2': 'Gestión estratégica de campañas en Meta Ads.',
+            'plans.p1B3': 'Diseño de piezas enfocadas en conversión.',
+            'plans.p1B4': 'Optimización de perfil y enlace directo a WhatsApp.',
+            'plans.p1B5': 'Reporte mensual claro con métricas clave.',
+            'plans.p2Kicker': 'Crecimiento comercial',
+            'plans.p2Title': 'Plan Crecimiento 360',
+            'plans.p2Desc': 'Pensado para empresas que buscan combinar pauta publicitaria activa, contenido estratégico y mejoras continuas en su web.',
+            'plans.p2B1': 'Todo lo incluido en el Plan Impulso Digital.',
+            'plans.p2B2': 'Campañas simultáneas en Meta Ads y Google Ads.',
+            'plans.p2B3': 'Calendario mensual de contenidos y guiones.',
+            'plans.p2B4': 'Optimización continua de landing page y embudo.',
+            'plans.p2B5': 'Reunión quincenal de seguimiento y ajustes.',
+            'plans.p3Kicker': 'Escala empresarial',
+            'plans.p3Title': 'Plan Escala & Performance',
+            'plans.p3Desc': 'Para marcas y tiendas online que necesitan volumen constante, medición avanzada de conversiones y equipo dedicado.',
+            'plans.p3B1': 'Estrategia omnicanal completa y testeo A/B continuo.',
+            'plans.p3B2': 'Configuración avanzada de píxel, API y analítica.',
+            'plans.p3B3': 'Mantenimiento evolutivo de web o tienda online.',
+            'plans.p3B4': 'Automatización de captación y seguimiento de leads.',
+            'plans.p3B5': 'Tablero de métricas en tiempo real y soporte prioritario.',
+            'faq.kicker': 'Dudas habituales',
+            'faq.title': 'Preguntas frecuentes sobre desarrollo web y marketing digital',
+            'faq.subtitle': 'Respuestas claras sobre plazos, modalidad de trabajo, presupuestos y soporte continuo.',
+            'faq.q1': '¿Cuánto tiempo demora el desarrollo de un sitio web?',
+            'faq.a1': 'Una landing page suele estar lista entre 10 y 15 días hábiles una vez definido el contenido. Una web institucional o tienda online demora entre 3 y 5 semanas según las integraciones requeridas.',
+            'faq.q2': '¿Cómo se definen los precios de los planes y sitios web?',
+            'faq.a2': 'Trabajamos con presupuestos personalizados según el alcance real de tu negocio. Después de una breve charla por WhatsApp te enviamos una propuesta detallada, clara y sin costos ocultos.',
+            'faq.q3': '¿Trabajan solo con empresas de Mendoza?',
+            'faq.a3': 'Nuestra base está en Mendoza, Argentina, pero acompañamos a clientes de todo el país y el exterior con reuniones virtuales, seguimiento ágil y comunicación directa.',
+            'faq.q4': '¿La inversión en pauta publicitaria está incluida en los planes?',
+            'faq.a4': 'No. El presupuesto publicitario que se abona directamente a Meta Ads o Google Ads se define aparte según tus metas y se paga directo desde tu cuenta publicitaria para total transparencia.',
+            'faq.q5': '¿Qué pasa después de lanzar la web? ¿Incluye soporte?',
+            'faq.a5': 'Sí. Entregamos tu sitio funcionando con capacitación para que puedas gestionarlo y ofrecemos planes de soporte técnico, actualizaciones y optimización continua.',
+            'faq.q6': '¿Puedo contratar solo el desarrollo web o solo marketing?',
+            'faq.a6': 'Por supuesto. Podés iniciar con tu sitio web a medida y sumar marketing digital más adelante, o viceversa, si ya contás con una web que convierte bien.',
+            'closing.kicker': 'Comencemos hoy',
+            'closing.title': 'Impulsá tu web y marketing digital con un mensaje',
+            'closing.subtitle': 'Contanos brevemente qué vendés y qué objetivo querés alcanzar. Te respondemos con una propuesta clara para tu web o estrategia de marketing.',
+            'closing.cta': 'Escribinos por WhatsApp',
+            'footer.srHeading': 'Información, navegación y contacto de DIVCODE',
+            'footer.brandAria': 'DIVCODE - Volver arriba',
+            'footer.logoAlt': 'Logo de DIVCODE, agencia de desarrollo web y marketing digital en Mendoza, Argentina',
+            'footer.desc': 'Agencia de desarrollo web y marketing digital orientada a conversión y crecimiento comercial.',
+            'footer.sectionsTitle': 'Secciones',
+            'footer.legalTitle': 'Legales y contacto',
+            'footer.terms': 'Términos y privacidad',
+            'footer.socialTitle': 'Redes sociales',
+            'footer.rights': 'Todos los derechos reservados.',
+            'modal.title': 'Términos y Política de Privacidad',
+            'modal.closeAria': 'Cerrar',
+            'modal.p1': '(Mendoza, Argentina) utiliza los canales de contacto proporcionados únicamente para responder consultas comerciales, elaborar presupuestos a medida y brindar soporte a clientes activos.',
+            'modal.p2': 'No compartimos ni comercializamos datos personales con terceros. Para consultas sobre tus datos podés escribirnos a',
+            'modal.btn': 'Entendido',
+            'wa.nav': 'Hola DIVCODE, quiero hacer una consulta sobre sus servicios.',
+            'wa.hero': 'Hola DIVCODE, quiero mi web y recibir asesoramiento.',
+            'wa.about': 'Hola DIVCODE, quiero conocer más sobre su forma de trabajo.',
+            'wa.solutions': 'Hola DIVCODE, quiero consultar por una Solución Web a medida.',
+            'wa.plan1': 'Hola DIVCODE, quiero consultar por el Plan Impulso Digital.',
+            'wa.plan2': 'Hola DIVCODE, quiero consultar por el Plan Crecimiento 360.',
+            'wa.plan3': 'Hola DIVCODE, quiero consultar por el Plan Escala y Performance.',
+            'wa.closing': 'Hola DIVCODE, vi su web y quiero empezar a potenciar mi negocio.',
+            'wa.footer': 'Hola DIVCODE, quiero hacer una consulta.',
+            'wa.floating': 'Hola DIVCODE, quiero hacer una consulta por WhatsApp.',
+            'wa.floatingTooltip': 'Hola DIVCODE, quiero consultar sobre mi proyecto web.',
+            'wa.floatingAria': 'Chatear con DIVCODE por WhatsApp',
+            'wa.tooltip': '¿Charlamos sobre tu web?',
+            'wa.tooltipCloseAria': 'Cerrar aviso de WhatsApp'
+          },
+          en: {
+            'meta.title': 'DIVCODE | Web Development & Digital Marketing in Mendoza',
+            'meta.description': 'We build custom websites, online stores, and digital marketing strategies that turn visits into clients. Contact our agency in Mendoza, Argentina.',
+            'meta.ogLocale': 'en_US',
+            'meta.imageAlt': 'DIVCODE - Web Development & Digital Marketing in Mendoza: over 40 completed projects and 30 satisfied clients',
+            'nav.brandAria': 'DIVCODE - Back to top',
+            'nav.logoAlt': 'DIVCODE logo, web development and digital marketing agency',
+            'nav.langSwitchAria': 'Language selector',
+            'nav.togglerAria': 'Toggle navigation menu',
+            'nav.home': 'Home',
+            'nav.about': 'About Us',
+            'nav.solutions': 'Web Solutions',
+            'nav.marketing': 'Digital Marketing',
+            'nav.plans': 'Marketing Plans',
+            'nav.faq': 'Frequently Asked Questions',
+            'nav.cta': "Let's Talk",
+            'hero.kicker': 'Web Development & Digital Marketing',
+            'hero.titlePrefix': 'We build custom websites and digital marketing that',
+            'hero.titleAccent': 'turn visits into clients',
+            'hero.lead': 'We design clear, fast digital experiences engineered to generate real inquiries, steady sales, and a strong professional presence for your business.',
+            'hero.cta': 'I WANT MY WEBSITE',
+            'hero.secondaryLink': 'Explore web solutions',
+            'hero.visualAria': 'DIVCODE: over 40 completed projects and over 30 satisfied clients',
+            'hero.portadaAlt': 'DIVCODE showcase: web development and digital marketing with over 40 completed projects and over 30 satisfied clients',
+            'about.kicker': 'About us',
+            'about.title': 'Digital agency in Argentina & worldwide: people behind every project',
+            'about.body': 'We are a multidisciplinary team in Mendoza passionate about technology, design, and real businesses. We listen to your goals, analyze your market, and build digital tools with human judgment, direct communication, and a focus on measurable results.',
+            'about.socialLabel': 'Connect with our team',
+            'about.emailAria': 'Send an email to DIVCODE',
+            'process.title': 'Workflow: Custom Web Development & Digital Strategy',
+            'process.subtitle': 'Five structured stages to take your brand from initial idea to an active sales channel.',
+            'process.badge': 'End-to-end process',
+            'process.step1Title': 'Discovery',
+            'process.step1Body': 'We analyze your business, competitors, and value proposition to set clear, measurable goals.',
+            'process.step2Title': 'Measure',
+            'process.step2Body': 'We define core metrics, conversion events, and real KPIs before writing a line of code.',
+            'process.step3Title': 'Web Development',
+            'process.step3Body': 'We design and develop a fast, clear website optimized for mobile users and search engines.',
+            'process.step4Title': 'Digital Strategy',
+            'process.step4Body': 'We launch aligned campaigns, content, and funnels designed to attract qualified traffic.',
+            'process.step5Title': 'Launch',
+            'process.step5Body': 'We go live, monitor initial performance, and support your project’s ongoing growth.',
+            'pillars.kicker': 'Our pillars',
+            'pillars.title': 'Why partner with our web development & digital marketing agency',
+            'pillars.subtitle': 'We combine technical expertise and business vision so every digital investment drives real value for your company.',
+            'pillars.card1Title': 'Conversion-focused web design & measurable results',
+            'pillars.card1Body': 'We do not build pages just to check a box. Every section, headline, and button is crafted to turn visits into real inquiries or sales.',
+            'pillars.card2Title': 'Continuous SEO optimization & digital growth',
+            'pillars.card2Body': 'Your business evolves and so does the market. We track real data to optimize campaigns, raise conversions, and scale what performs best.',
+            'pillars.card3Title': 'Transparency across development & ad campaigns',
+            'pillars.card3Body': 'You always know which stage your project is in, what deliverables you receive, and what comes next—no fine print or empty jargon.',
+            'testimonials.kicker': 'Client testimonials',
+            'testimonials.title': 'Clients in Argentina & abroad who already trust DIVCODE',
+            'testimonials.subtitle': 'Companies and growing brands that strengthened their digital presence and commercial inquiries with our team.',
+            'testimonials.carouselAria': 'Satisfied client testimonials',
+            'testimonials.prevAria': 'Previous testimonial',
+            'testimonials.nextAria': 'Next testimonial',
+            'testimonials.slide1Aria': 'Testimonial 1',
+            'testimonials.slide2Aria': 'Testimonial 2',
+            'testimonials.slide3Aria': 'Testimonial 3',
+            'testimonials.slide4Aria': 'Testimonial 4',
+            'testimonials.slide5Aria': 'Testimonial 5',
+            'testimonials.slide6Aria': 'Testimonial 6',
+            'testimonials.slide7Aria': 'Testimonial 7',
+            'testimonials.q1Body': '“We redesigned our landing page with DIVCODE and doubled our qualified WhatsApp inquiries in the very first month. What we value most is their technical clarity and steady follow-up.”',
+            'testimonials.q1Name': 'Martín Quiroga',
+            'testimonials.q1Role': 'Commercial Director · Bodega & Almacén del Valle (Mendoza)',
+            'testimonials.q2Body': '“We needed a trustworthy corporate website that clearly explained our services. They understood our industry from the first meeting and met every agreed deadline.”',
+            'testimonials.q2Name': 'Carolina Pereyra',
+            'testimonials.q2Role': 'Founding Partner · Pereyra & Assoc. Accounting Firm',
+            'testimonials.q3Body': '“We went from selling only through Instagram to running a 24/7 online store with integrated payments and structured ad campaigns. Today it is our primary sales channel.”',
+            'testimonials.q3Name': 'Lucas Benítez',
+            'testimonials.q3Role': 'Co-founder · Nexo Sports Equipment',
+            'testimonials.q4Body': '“With their digital marketing plan we stopped spending blindly. Every month we know exactly which campaigns bring in patients and what is being optimized to keep growing.”',
+            'testimonials.q4Name': 'Valeria Sosa',
+            'testimonials.q4Role': 'General Manager · Sarmiento Dental Clinic',
+            'testimonials.q5Body': '“The new website loads instantly on mobile and every property routes straight to WhatsApp with the listing details ready. Inquiry quality improved dramatically.”',
+            'testimonials.q5Name': 'Federico Morales',
+            'testimonials.q5Role': 'Principal · Morales Real Estate Mendoza',
+            'testimonials.q6Body': '“They guided us through our entire e-commerce launch and Meta Ads setup. The store is super easy to manage and sales grew right from the first week.”',
+            'testimonials.q6Name': 'Julieta Navarro',
+            'testimonials.q6Role': 'Founder · Tierra Alta Natural Skincare',
+            'testimonials.q7Body': '“We value the total transparency of their process: we always knew what stage the website was in and received clear metrics to make business decisions with real data.”',
+            'testimonials.q7Name': 'Esteban Rivarola',
+            'testimonials.q7Role': 'Managing Partner · Cuyo Engineering & Services',
+            'testimonials.q1AvatarAlt': 'Profile photo of Martín Quiroga, Commercial Director at Bodega & Almacén del Valle',
+            'testimonials.q2AvatarAlt': 'Profile photo of Carolina Pereyra, Founding Partner at Pereyra & Assoc. Accounting Firm',
+            'testimonials.q3AvatarAlt': 'Profile photo of Lucas Benítez, Co-founder at Nexo Sports Equipment',
+            'testimonials.q4AvatarAlt': 'Profile photo of Valeria Sosa, General Manager at Sarmiento Dental Clinic',
+            'testimonials.q5AvatarAlt': 'Profile photo of Federico Morales, Principal at Morales Real Estate Mendoza',
+            'testimonials.q6AvatarAlt': 'Profile photo of Julieta Navarro, Founder at Tierra Alta Natural Skincare',
+            'testimonials.q7AvatarAlt': 'Profile photo of Esteban Rivarola, Managing Partner at Cuyo Engineering & Services',
+            'solutions.kicker': 'Web development',
+            'solutions.title': 'Custom Web Development Solutions',
+            'solutions.subtitle': 'Clean architecture, fast loading speeds, and design tailored to every stage of your brand.',
+            'solutions.row1Title': 'High-converting landing page',
+            'solutions.row1Alt': 'Black and white laptop displaying a conversion-focused landing page',
+            'solutions.row1Body': 'A page 100% focused on a single action: capturing leads, promoting a key service, or maximizing Meta and Google ad campaigns.',
+            'solutions.row1Meta': 'Includes persuasive structure · Direct WhatsApp integration · Mobile & speed optimization.',
+            'solutions.row2Title': 'Corporate & institutional website',
+            'solutions.row2Alt': 'Black and white corporate office monitor displaying an institutional website',
+            'solutions.row2Body': 'A solid digital presence for companies and professional firms that need to showcase their track record, organize services, and build instant trust.',
+            'solutions.row2Meta': 'Includes multiple sections · Foundational technical SEO · Scalable corporate design.',
+            'solutions.row3Title': 'E-commerce online store',
+            'solutions.row3Alt': 'Black and white e-commerce online store on smartphone and laptop beside shipping package',
+            'solutions.row3Body': 'A complete, easy-to-manage e-commerce store built to sell 24/7 with an organized catalog, local payment gateways, and shipping integrations.',
+            'solutions.row3Meta': 'Includes inventory management · Integrated payment gateways · Frictionless checkout experience.',
+            'solutions.note': 'Not sure which format fits your business best? We will help you choose in a quick chat.',
+            'solutions.cta': 'ASK ABOUT WEB SOLUTIONS',
+            'marketing.kicker': 'Digital marketing',
+            'marketing.title': 'Full-funnel digital marketing: Meta Ads, Google Ads & SEO for growth',
+            'marketing.subtitle': 'We align content, paid media, and your website so every dollar invested works together in a single customer acquisition system.',
+            'marketing.quote': '“Every day without a solid digital strategy is customers you choose to leave to your competition.”',
+            'marketing.chartKicker': 'Estimated projection · Full-funnel plan',
+            'marketing.chartTitle': 'Estimated conversion growth',
+            'marketing.chartMetric': '+215%',
+            'marketing.chartMetricSub': 'in 6 months',
+            'marketing.chartAria': 'Bar chart showing estimated conversion growth over 6 months with a full-funnel marketing plan',
+            'marketing.chartHint': 'Month 6 · Consolidated engine: organic SEO traffic + scaled ad campaigns.',
+            'marketing.chartDisclaimer': 'Illustrative projection based on combined website optimization, paid media, and ongoing SEO.',
+            'plans.title': 'DIGITAL MARKETING PLANS',
+            'plans.subtitle': 'Tailored proposals with no rigid price table: we build your quote around your company size and growth targets.',
+            'plans.scopeNote': 'Format: Custom quote · Inquire',
+            'plans.cta': 'I WANT THIS PLAN',
+            'plans.p1Kicker': 'Most popular · Initial boost',
+            'plans.p1Title': 'Digital Boost Plan',
+            'plans.p1Desc': 'Ideal for local businesses and service providers looking to structure their presence and receive steady WhatsApp inquiries.',
+            'plans.p1B1': 'Initial audit of your brand and digital channels.',
+            'plans.p1B2': 'Strategic Meta Ads campaign management.',
+            'plans.p1B3': 'Conversion-focused ad creative design.',
+            'plans.p1B4': 'Profile optimization and direct WhatsApp routing.',
+            'plans.p1B5': 'Clear monthly report with key performance metrics.',
+            'plans.p2Kicker': 'Commercial growth',
+            'plans.p2Title': '360 Growth Plan',
+            'plans.p2Desc': 'Built for companies looking to combine active paid advertising, strategic content, and ongoing website optimization.',
+            'plans.p2B1': 'Everything included in the Digital Boost Plan.',
+            'plans.p2B2': 'Simultaneous Meta Ads and Google Ads campaigns.',
+            'plans.p2B3': 'Monthly content calendar and video scripts.',
+            'plans.p2B4': 'Continuous landing page and funnel optimization.',
+            'plans.p2B5': 'Bi-weekly follow-up and strategy alignment call.',
+            'plans.p3Kicker': 'Enterprise scale',
+            'plans.p3Title': 'Scale & Performance Plan',
+            'plans.p3Desc': 'For established brands and online stores that need consistent volume, advanced conversion tracking, and a dedicated team.',
+            'plans.p3B1': 'Full omnichannel strategy and ongoing A/B testing.',
+            'plans.p3B2': 'Advanced Pixel, Conversion API, and analytics setup.',
+            'plans.p3B3': 'Evolving maintenance for your website or store.',
+            'plans.p3B4': 'Lead capture and follow-up automation workflows.',
+            'plans.p3B5': 'Real-time KPI dashboard and priority support.',
+            'faq.kicker': 'Common questions',
+            'faq.title': 'Frequently asked questions about web development & digital marketing',
+            'faq.subtitle': 'Clear answers on timelines, workflow, custom quotes, and ongoing technical support.',
+            'faq.q1': 'How long does it take to build a website?',
+            'faq.a1': 'A landing page is typically ready within 10 to 15 business days once content is confirmed. A corporate website or online store takes 3 to 5 weeks depending on required integrations.',
+            'faq.q2': 'How are website and marketing plan prices determined?',
+            'faq.a2': 'We prepare custom quotes tailored to the actual scope of your business. After a brief WhatsApp chat, we send a clear, itemized proposal with no hidden fees.',
+            'faq.q3': 'Do you only work with businesses in Mendoza?',
+            'faq.a3': 'Our headquarters are in Mendoza, Argentina, and we partner with clients across the country and internationally through online meetings, agile tracking, and direct communication.',
+            'faq.q4': 'Is ad spend included in the marketing plans?',
+            'faq.a4': 'No. Your advertising budget paid directly to Meta Ads or Google Ads is defined separately based on your goals and billed directly from your own ad account for complete transparency.',
+            'faq.q5': 'What happens after the website launches? Is support included?',
+            'faq.a5': 'Yes. We deliver your live website along with training so you can manage it, plus optional technical support, updates, and continuous optimization plans.',
+            'faq.q6': 'Can I hire only web development or only marketing?',
+            'faq.a6': 'Of course. You can start with a custom website and add digital marketing later, or hire our marketing team directly if you already have a high-converting site.',
+            'closing.kicker': "Let's start today",
+            'closing.title': 'Grow your website and digital marketing with one message',
+            'closing.subtitle': 'Tell us briefly what you sell and what goal you want to achieve. We will reply with a clear proposal for your website or marketing strategy.',
+            'closing.cta': 'Message us on WhatsApp',
+            'footer.srHeading': 'DIVCODE information, navigation and contact',
+            'footer.brandAria': 'DIVCODE - Back to top',
+            'footer.logoAlt': 'DIVCODE logo, web development and digital marketing agency in Mendoza, Argentina',
+            'footer.desc': 'Web development and digital marketing agency focused on conversion and commercial growth.',
+            'footer.sectionsTitle': 'Sections',
+            'footer.legalTitle': 'Legal & contact',
+            'footer.terms': 'Terms & privacy',
+            'footer.socialTitle': 'Social media',
+            'footer.rights': 'All rights reserved.',
+            'modal.title': 'Terms & Privacy Policy',
+            'modal.closeAria': 'Close',
+            'modal.p1': '(Mendoza, Argentina) uses the provided contact channels solely to respond to business inquiries, prepare custom quotes, and support active clients.',
+            'modal.p2': 'We never share or sell personal data to third parties. For questions regarding your information, write to us at',
+            'modal.btn': 'Got it',
+            'wa.nav': 'Hello DIVCODE, I would like to inquire about your services.',
+            'wa.hero': 'Hello DIVCODE, I want my website and would like some advice.',
+            'wa.about': 'Hello DIVCODE, I would like to learn more about how you work.',
+            'wa.solutions': 'Hello DIVCODE, I would like to ask about a Custom Web Solution.',
+            'wa.plan1': 'Hello DIVCODE, I would like to ask about the Digital Boost Plan.',
+            'wa.plan2': 'Hello DIVCODE, I would like to ask about the 360 Growth Plan.',
+            'wa.plan3': 'Hello DIVCODE, I would like to ask about the Scale & Performance Plan.',
+            'wa.closing': 'Hello DIVCODE, I saw your website and want to start growing my business.',
+            'wa.footer': 'Hello DIVCODE, I would like to make an inquiry.',
+            'wa.floating': 'Hello DIVCODE, I would like to chat via WhatsApp.',
+            'wa.floatingTooltip': 'Hello DIVCODE, I would like to ask about my website project.',
+            'wa.floatingAria': 'Chat with DIVCODE on WhatsApp',
+            'wa.tooltip': 'Need help with your web?',
+            'wa.tooltipCloseAria': 'Close WhatsApp message'
+          }
+        };
+
+        const waLinks = document.querySelectorAll('.js-wa-link');
+        const langButtons = document.querySelectorAll('.lang-btn[data-lang]');
+
+        function syncWhatsAppLinks() {
+          waLinks.forEach((link) => {
+            const customMessage = link.getAttribute('data-wa-msg') || 'Hola DIVCODE, quiero hacer una consulta.';
+            link.setAttribute(
+              'href',
+              `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(customMessage)}`
+            );
+          });
+        }
+
+        // =================================================================
+        // GRÁFICO DE BARRAS D3.JS: CRECIMIENTO ESTIMADO DE CONVERSIONES (#marketing)
+        // =================================================================
+        const MARKETING_CHART_DATA = {
+          es: {
+            stages: [
+              {
+                label: 'Base',
+                value: 100,
+                growth: 'Base',
+                detail: 'Mes 0 · Diagnóstico inicial, medición GA4/píxel y punto de partida.',
+                isAccent: false
+              },
+              {
+                label: 'Mes 1–2',
+                value: 145,
+                growth: '+45%',
+                detail: 'Mes 1–2 · Optimización de landing page y primeras campañas segmentadas.',
+                isAccent: false
+              },
+              {
+                label: 'Mes 3–4',
+                value: 210,
+                growth: '+110%',
+                detail: 'Mes 3–4 · Testeo A/B de anuncios, ajuste de audiencias y SEO on-page.',
+                isAccent: true
+              },
+              {
+                label: 'Mes 5',
+                value: 275,
+                growth: '+175%',
+                detail: 'Mes 5 · Escala omnicanal en Meta Ads + Google Ads y embudo afinado.',
+                isAccent: true
+              },
+              {
+                label: 'Mes 6',
+                value: 315,
+                growth: '+215%',
+                detail: 'Mes 6 · Sistema consolidado: tráfico orgánico SEO + campañas escaladas.',
+                isAccent: true
+              }
+            ]
+          },
+          en: {
+            stages: [
+              {
+                label: 'Base',
+                value: 100,
+                growth: 'Base',
+                detail: 'Month 0 · Initial audit, GA4/pixel tracking, and baseline benchmark.',
+                isAccent: false
+              },
+              {
+                label: 'Mo 1–2',
+                value: 145,
+                growth: '+45%',
+                detail: 'Month 1–2 · Landing page optimization and initial targeted campaigns.',
+                isAccent: false
+              },
+              {
+                label: 'Mo 3–4',
+                value: 210,
+                growth: '+110%',
+                detail: 'Month 3–4 · Creative A/B testing, audience refinement, and on-page SEO.',
+                isAccent: true
+              },
+              {
+                label: 'Mo 5',
+                value: 275,
+                growth: '+175%',
+                detail: 'Month 5 · Omnichannel scaling across Meta Ads + Google Ads.',
+                isAccent: true
+              },
+              {
+                label: 'Mo 6',
+                value: 315,
+                growth: '+215%',
+                detail: 'Month 6 · Consolidated engine: organic SEO traffic + scaled ad campaigns.',
+                isAccent: true
+              }
+            ]
+          }
+        };
+
+        const marketingChartEl = document.getElementById('marketingGrowthChart');
+        const marketingChartDetailText = document.getElementById('marketingChartDetailText');
+        const marketingChartDetailMetric = document.getElementById('marketingChartDetailMetric');
+        let marketingChartAnimatedOnce = false;
+        let activeMarketingStageIndex = 4;
+
+        function renderMarketingChart(renderMode) {
+          if (!marketingChartEl || typeof window.d3 === 'undefined') return;
+
+          const d3Lib = window.d3;
+          const lang = document.documentElement.getAttribute('lang') === 'en' ? 'en' : 'es';
+          const chartConfig = MARKETING_CHART_DATA[lang] || MARKETING_CHART_DATA.es;
+          const dataset = chartConfig.stages;
+
+          const width = 480;
+          const height = 236;
+          const margin = { top: 28, right: 14, bottom: 34, left: 42 };
+          const innerWidth = width - margin.left - margin.right;
+          const innerHeight = height - margin.top - margin.bottom;
+
+          const rootStyles = window.getComputedStyle(document.documentElement);
+          const colorBorder = rootStyles.getPropertyValue('--dc-border-alt').trim() || '#dfe4e1';
+          const colorMuted = rootStyles.getPropertyValue('--dc-muted-alt').trim() || '#4b524e';
+          const colorHeading = rootStyles.getPropertyValue('--dc-heading-alt').trim() || '#111412';
+          const colorKicker = rootStyles.getPropertyValue('--dc-kicker-alt').trim() || '#3b6907';
+          const colorNeon = rootStyles.getPropertyValue('--dc-neon').trim() || '#84f516';
+
+          d3Lib.select(marketingChartEl).selectAll('*').remove();
+
+          const svg = d3Lib
+            .select(marketingChartEl)
+            .append('svg')
+            .attr('viewBox', `0 0 ${width} ${height}`)
+            .attr('aria-hidden', 'true');
+
+          const defs = svg.append('defs');
+          const neonGrad = defs
+            .append('linearGradient')
+            .attr('id', 'dcMarketingBarNeon')
+            .attr('x1', '0%')
+            .attr('y1', '0%')
+            .attr('x2', '0%')
+            .attr('y2', '100%');
+          neonGrad.append('stop').attr('offset', '0%').attr('stop-color', colorNeon);
+          neonGrad.append('stop').attr('offset', '100%').attr('stop-color', '#5eb809');
+
+          const baseGrad = defs
+            .append('linearGradient')
+            .attr('id', 'dcMarketingBarBase')
+            .attr('x1', '0%')
+            .attr('y1', '0%')
+            .attr('x2', '0%')
+            .attr('y2', '100%');
+          baseGrad.append('stop').attr('offset', '0%').attr('stop-color', '#3a423e');
+          baseGrad.append('stop').attr('offset', '100%').attr('stop-color', '#181c1a');
+
+          const g = svg.append('g').attr('transform', `translate(${margin.left},${margin.top})`);
+
+          const x = d3Lib
+            .scaleBand()
+            .domain(dataset.map((d) => d.label))
+            .range([0, innerWidth])
+            .padding(0.32);
+
+          const y = d3Lib.scaleLinear().domain([0, 350]).range([innerHeight, 0]);
+
+          g.append('g')
+            .attr('class', 'marketing-grid')
+            .call(
+              d3Lib
+                .axisLeft(y)
+                .tickValues([100, 200, 300])
+                .tickSize(-innerWidth)
+                .tickFormat('')
+            )
+            .call((axis) => axis.select('.domain').remove())
+            .selectAll('line')
+            .attr('stroke', colorBorder)
+            .attr('stroke-dasharray', '3,4');
+
+          g.append('g')
+            .call(d3Lib.axisLeft(y).tickValues([100, 200, 300]).tickSize(0))
+            .call((axis) => axis.select('.domain').remove())
+            .selectAll('text')
+            .attr('fill', colorMuted)
+            .attr('font-size', '11px')
+            .attr('font-weight', '600')
+            .attr('dx', '-6')
+            .style('font-variant-numeric', 'tabular-nums');
+
+          g.append('g')
+            .attr('transform', `translate(0,${innerHeight})`)
+            .call(d3Lib.axisBottom(x).tickSize(0))
+            .call((axis) => axis.select('.domain').attr('stroke', colorBorder))
+            .selectAll('text')
+            .attr('fill', colorHeading)
+            .attr('font-size', '12px')
+            .attr('font-weight', '700')
+            .attr('dy', '12');
+
+          const updateStageReadout = (idx) => {
+            const item = dataset[idx] || dataset[dataset.length - 1];
+            activeMarketingStageIndex = idx;
+            if (marketingChartDetailText) marketingChartDetailText.textContent = item.detail;
+            if (marketingChartDetailMetric) marketingChartDetailMetric.textContent = item.growth;
+
+            barGroups
+              .select('.marketing-chart-bar')
+              .attr('opacity', (_, barIdx) => (barIdx === idx ? 1 : 0.72));
+          };
+
+          const barGroups = g
+            .selectAll('.marketing-chart-bar-group')
+            .data(dataset)
+            .enter()
+            .append('g')
+            .attr('class', 'marketing-chart-bar-group')
+            .attr('tabindex', '0')
+            .attr('role', 'button')
+            .attr('aria-label', (d) => `${d.label}: ${d.growth} — ${d.detail}`)
+            .on('mouseenter', (_, d) => {
+              updateStageReadout(dataset.indexOf(d));
+            })
+            .on('focus', (_, d) => {
+              updateStageReadout(dataset.indexOf(d));
+            })
+            .on('click', (_, d) => {
+              updateStageReadout(dataset.indexOf(d));
+            })
+            .on('keydown', (event, d) => {
+              if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                updateStageReadout(dataset.indexOf(d));
+              }
+            });
+
+          const bars = barGroups
+            .append('rect')
+            .attr('class', 'marketing-chart-bar')
+            .attr('x', (d) => x(d.label))
+            .attr('width', x.bandwidth())
+            .attr('rx', 7)
+            .attr('ry', 7)
+            .attr('fill', (d) => (d.isAccent ? 'url(#dcMarketingBarNeon)' : 'url(#dcMarketingBarBase)'))
+            .attr('opacity', (_, idx) => (idx === activeMarketingStageIndex ? 1 : 0.78));
+
+          const valueLabels = barGroups
+            .append('text')
+            .attr('x', (d) => (x(d.label) || 0) + x.bandwidth() / 2)
+            .attr('text-anchor', 'middle')
+            .attr('font-size', '12px')
+            .attr('font-weight', '800')
+            .attr('fill', (d) => (d.isAccent ? colorKicker : colorHeading))
+            .style('font-variant-numeric', 'tabular-nums')
+            .text((d) => d.growth);
+
+          const prefersReduced =
+            window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+          if (renderMode === 'baseline' && !prefersReduced) {
+            bars.attr('y', innerHeight).attr('height', 0);
+            valueLabels.attr('y', innerHeight - 8).attr('opacity', 0);
+          } else if (renderMode === 'animate' && !prefersReduced) {
+            bars
+              .attr('y', innerHeight)
+              .attr('height', 0)
+              .transition()
+              .duration(760)
+              .delay((_, i) => i * 105)
+              .ease(d3Lib.easeCubicOut)
+              .attr('y', (d) => y(d.value))
+              .attr('height', (d) => Math.max(0, innerHeight - y(d.value)));
+
+            valueLabels
+              .attr('y', innerHeight - 8)
+              .attr('opacity', 0)
+              .transition()
+              .duration(520)
+              .delay((_, i) => 220 + i * 105)
+              .ease(d3Lib.easeCubicOut)
+              .attr('y', (d) => y(d.value) - 9)
+              .attr('opacity', 1);
+          } else {
+            bars
+              .attr('y', (d) => y(d.value))
+              .attr('height', (d) => Math.max(0, innerHeight - y(d.value)));
+            valueLabels.attr('y', (d) => y(d.value) - 9).attr('opacity', 1);
+          }
+
+          updateStageReadout(activeMarketingStageIndex);
+        }
+
+        function applyLanguage(lang) {
+          const safeLang = lang === 'en' ? 'en' : 'es';
+          const dict = TRANSLATIONS[safeLang];
+          document.documentElement.setAttribute('lang', safeLang);
+
+          // Actualiza metadatos del documento (SEO, Open Graph y Twitter Card)
+          if (dict['meta.title']) {
+            document.title = dict['meta.title'];
+            const ogTitle = document.querySelector('meta[property="og:title"]');
+            const twTitle = document.querySelector('meta[name="twitter:title"]');
+            if (ogTitle) ogTitle.setAttribute('content', dict['meta.title']);
+            if (twTitle) twTitle.setAttribute('content', dict['meta.title']);
+          }
+          if (dict['meta.description']) {
+            const metaDesc = document.querySelector('meta[name="description"]');
+            const ogDesc = document.querySelector('meta[property="og:description"]');
+            const twDesc = document.querySelector('meta[name="twitter:description"]');
+            if (metaDesc) metaDesc.setAttribute('content', dict['meta.description']);
+            if (ogDesc) ogDesc.setAttribute('content', dict['meta.description']);
+            if (twDesc) twDesc.setAttribute('content', dict['meta.description']);
+          }
+          if (dict['meta.ogLocale']) {
+            const ogLocale = document.querySelector('meta[property="og:locale"]');
+            const ogAltLocale = document.querySelector('meta[property="og:locale:alternate"]');
+            if (ogLocale) ogLocale.setAttribute('content', dict['meta.ogLocale']);
+            if (ogAltLocale) ogAltLocale.setAttribute('content', safeLang === 'en' ? 'es_AR' : 'en_US');
+          }
+          if (typeof syncSeoUrls === 'function') {
+            syncSeoUrls(safeLang);
+          }
+          if (dict['meta.imageAlt']) {
+            const ogImgAlt = document.querySelector('meta[property="og:image:alt"]');
+            const twImgAlt = document.querySelector('meta[name="twitter:image:alt"]');
+            if (ogImgAlt) ogImgAlt.setAttribute('content', dict['meta.imageAlt']);
+            if (twImgAlt) twImgAlt.setAttribute('content', dict['meta.imageAlt']);
+          }
+
+          // Actualiza textos visibles
+          document.querySelectorAll('[data-i18n]').forEach((el) => {
+            const key = el.getAttribute('data-i18n');
+            if (key && dict[key]) {
+              el.textContent = dict[key];
+            }
+          });
+
+          // Actualiza atributos aria-label
+          document.querySelectorAll('[data-i18n-aria]').forEach((el) => {
+            const key = el.getAttribute('data-i18n-aria');
+            if (key && dict[key]) {
+              el.setAttribute('aria-label', dict[key]);
+            }
+          });
+
+          // Actualiza atributos alt de imágenes
+          document.querySelectorAll('[data-i18n-alt]').forEach((el) => {
+            const key = el.getAttribute('data-i18n-alt');
+            if (key && dict[key]) {
+              el.setAttribute('alt', dict[key]);
+            }
+          });
+
+          // Actualiza mensajes de WhatsApp prearmados en el idioma seleccionado
+          document.querySelectorAll('[data-i18n-wa]').forEach((el) => {
+            const key = el.getAttribute('data-i18n-wa');
+            if (key && dict[key]) {
+              el.setAttribute('data-wa-msg', dict[key]);
+            }
+          });
+          syncWhatsAppLinks();
+
+          // Estado visual activo del selector ES | EN
+          langButtons.forEach((btn) => {
+            const isSelected = btn.getAttribute('data-lang') === safeLang;
+            btn.classList.toggle('is-active', isSelected);
+            btn.setAttribute('aria-pressed', String(isSelected));
+          });
+
+          renderMarketingChart(marketingChartAnimatedOnce ? 'static' : 'baseline');
+
+          if (typeof syncNavSpyIndicator === 'function' || typeof updateScrollProgress === 'function') {
+            requestAnimationFrame(() => {
+              if (typeof syncNavSpyIndicator === 'function') syncNavSpyIndicator();
+              if (typeof updateScrollProgress === 'function') updateScrollProgress();
+            });
+          }
+        }
+
+        langButtons.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const chosenLang = btn.getAttribute('data-lang') === 'en' ? 'en' : 'es';
+            applyLanguage(chosenLang);
+            if (window.history && typeof window.history.replaceState === 'function') {
+              try {
+                const nextUrl = new URL(window.location.href);
+                if (chosenLang === 'en') {
+                  nextUrl.searchParams.set('lang', 'en');
+                } else {
+                  nextUrl.searchParams.delete('lang');
+                }
+                window.history.replaceState(null, '', nextUrl.toString());
+              } catch (e) {
+                // Ignora errores si la URL actual no admite modificación
+              }
+            }
+            if (typeof window.gtag === 'function') {
+              window.gtag('event', 'language_switch', {
+                event_category: 'engagement',
+                language: chosenLang
+              });
+            }
+            try {
+              localStorage.setItem(LANG_STORAGE_KEY, chosenLang);
+            } catch (e) {
+              // Ignora errores si el almacenamiento local está restringido
+            }
+          });
+        });
+
+        // Sincroniza canonical, hreflang (es / es-AR / en / x-default), Open Graph y JSON-LD
+        function syncSeoUrls(activeLang) {
+          const hasHttpOrigin =
+            window.location &&
+            window.location.origin &&
+            /^https?:\/\//i.test(window.location.origin);
+          const baseUrl = hasHttpOrigin ? window.location.origin : 'https://divcode.com.ar';
+          const pathName =
+            hasHttpOrigin && window.location.pathname ? window.location.pathname : '/';
+          const normalizedPath = pathName.startsWith('/') ? pathName : `/${pathName}`;
+          const spanishUrl = `${baseUrl}${normalizedPath}`;
+          const englishUrl = `${spanishUrl}?lang=en`;
+          const activePageUrl = activeLang === 'en' ? englishUrl : spanishUrl;
+          const shareImageUrl = `${baseUrl}/assets/aistudio/divcode-portada_db6c2a52.webp`;
+
+          const canonicalEl = document.getElementById('canonicalUrlLink');
+          const hreflangEsEl = document.getElementById('hreflangEsLink');
+          const hreflangEsArEl = document.getElementById('hreflangEsArLink');
+          const hreflangEnEl = document.getElementById('hreflangEnLink');
+          const hreflangDefaultEl = document.getElementById('hreflangDefaultLink');
+          const ogUrlEl = document.querySelector('meta[property="og:url"]');
+          const ogImgEl = document.querySelector('meta[property="og:image"]');
+          const twUrlEl = document.querySelector('meta[name="twitter:url"]');
+          const twImgEl = document.querySelector('meta[name="twitter:image"]');
+
+          if (canonicalEl) canonicalEl.setAttribute('href', activePageUrl);
+          if (hreflangEsEl) hreflangEsEl.setAttribute('href', spanishUrl);
+          if (hreflangEsArEl) hreflangEsArEl.setAttribute('href', spanishUrl);
+          if (hreflangEnEl) hreflangEnEl.setAttribute('href', englishUrl);
+          if (hreflangDefaultEl) hreflangDefaultEl.setAttribute('href', spanishUrl);
+          if (ogUrlEl) ogUrlEl.setAttribute('content', activePageUrl);
+          if (ogImgEl) ogImgEl.setAttribute('content', shareImageUrl);
+          if (twUrlEl) twUrlEl.setAttribute('content', activePageUrl);
+          if (twImgEl) twImgEl.setAttribute('content', shareImageUrl);
+
+          const schemaEl = document.getElementById('divcodeLocalBusinessSchema');
+          if (schemaEl) {
+            try {
+              const schemaData = JSON.parse(schemaEl.textContent || '{}');
+              schemaData['@id'] = `${baseUrl}/#organization`;
+              schemaData.url = activePageUrl;
+              schemaData.image = shareImageUrl;
+              schemaData.logo = `${baseUrl}/assets/aistudio/divcode-logo_41ca1d5f.png`;
+              schemaEl.textContent = JSON.stringify(schemaData, null, 2);
+            } catch (e) {
+              // Mantiene el JSON-LD estático si falla el parseo
+            }
+          }
+
+          const webSiteSchemaEl = document.getElementById('divcodeWebSiteSchema');
+          if (webSiteSchemaEl) {
+            try {
+              const siteDict = TRANSLATIONS[activeLang === 'en' ? 'en' : 'es'] || TRANSLATIONS.es;
+              const siteGraph = JSON.parse(webSiteSchemaEl.textContent || '{}');
+              if (Array.isArray(siteGraph['@graph'])) {
+                siteGraph['@graph'].forEach((node) => {
+                  if (node['@type'] === 'WebSite') {
+                    node['@id'] = `${baseUrl}/#website`;
+                    node.url = `${baseUrl}/`;
+                    node.publisher = { '@id': `${baseUrl}/#organization` };
+                  } else if (node['@type'] === 'WebPage') {
+                    node['@id'] = `${activePageUrl}#webpage`;
+                    node.url = activePageUrl;
+                    node.name = siteDict['meta.title'] || node.name;
+                    node.description = siteDict['meta.description'] || node.description;
+                    node.inLanguage = activeLang === 'en' ? 'en' : 'es-AR';
+                    node.isPartOf = { '@id': `${baseUrl}/#website` };
+                    node.about = { '@id': `${baseUrl}/#organization` };
+                    node.primaryImageOfPage = { '@type': 'ImageObject', url: shareImageUrl };
+                  }
+                });
+                webSiteSchemaEl.textContent = JSON.stringify(siteGraph, null, 2);
+              }
+            } catch (e) {
+              // Mantiene el JSON-LD estático si falla el parseo
+            }
+          }
+
+          const faqSchemaEl = document.getElementById('divcodeFaqSchema');
+          if (faqSchemaEl) {
+            const safeLang = activeLang === 'en' ? 'en' : 'es';
+            const faqDict = TRANSLATIONS[safeLang] || TRANSLATIONS.es;
+            const faqEntities = [1, 2, 3, 4, 5, 6]
+              .map((idx) => {
+                const question = faqDict[`faq.q${idx}`];
+                const answer = faqDict[`faq.a${idx}`];
+                if (!question || !answer) return null;
+                return {
+                  '@type': 'Question',
+                  name: question,
+                  acceptedAnswer: {
+                    '@type': 'Answer',
+                    text: answer
+                  }
+                };
+              })
+              .filter(Boolean);
+
+            if (faqEntities.length > 0) {
+              faqSchemaEl.textContent = JSON.stringify(
+                {
+                  '@context': 'https://schema.org',
+                  '@type': 'FAQPage',
+                  '@id': `${activePageUrl}#faq`,
+                  name: faqDict['faq.title'] || 'Preguntas frecuentes sobre desarrollo web y marketing digital',
+                  url: `${activePageUrl}#faq`,
+                  inLanguage: safeLang === 'en' ? 'en' : 'es-AR',
+                  mainEntity: faqEntities
+                },
+                null,
+                2
+              );
+            }
+          }
+        }
+
+        // Inicializa idioma guardado o indicado por URL (Español por defecto)
+        const initialLang = document.documentElement.getAttribute('lang') === 'en' ? 'en' : 'es';
+        applyLanguage(initialLang);
+
+        // =================================================================
+        // MEDICIÓN DE CONVERSIÓN EN CTAs DE WHATSAPP (GA4)
+        // =================================================================
+        const WA_CTA_LOCATIONS = {
+          'wa.nav': 'navbar',
+          'wa.hero': 'hero_primary',
+          'wa.about': 'about_social',
+          'wa.solutions': 'solutions_cta',
+          'wa.plan1': 'plan_impulso_digital',
+          'wa.plan2': 'plan_crecimiento_360',
+          'wa.plan3': 'plan_escala_performance',
+          'wa.closing': 'closing_cta',
+          'wa.footer': 'footer_social',
+          'wa.floating': 'floating_button',
+          'wa.floatingTooltip': 'floating_tooltip'
+        };
+
+        waLinks.forEach((link) => {
+          link.addEventListener('click', () => {
+            if (typeof window.gtag !== 'function') return;
+
+            const waKey = link.getAttribute('data-i18n-wa') || '';
+            const containerEl = link.closest('section[id], header, footer');
+            const sectionId = containerEl && containerEl.id ? containerEl.id : containerEl ? containerEl.tagName.toLowerCase() : 'floating_widget';
+            const ctaLocation = WA_CTA_LOCATIONS[waKey] || sectionId;
+            const rawText = (link.textContent || '').replace(/\s+/g, ' ').trim();
+            const ctaLabel = rawText || link.getAttribute('aria-label') || ctaLocation;
+            const currentLang = document.documentElement.getAttribute('lang') || 'es';
+            const targetUrl = link.getAttribute('href') || '';
+
+            window.gtag('event', 'whatsapp_cta_click', {
+              event_category: 'engagement',
+              event_label: ctaLabel,
+              cta_location: ctaLocation,
+              cta_label: ctaLabel,
+              section_id: sectionId,
+              language: currentLang,
+              link_url: targetUrl,
+              transport_type: 'beacon'
+            });
+
+            window.gtag('event', 'generate_lead', {
+              event_category: 'conversion',
+              event_label: ctaLocation,
+              lead_source: 'whatsapp',
+              cta_location: ctaLocation,
+              language: currentLang,
+              transport_type: 'beacon'
+            });
+          });
+        });
+
+        // Tooltip sutil para el botón flotante de WhatsApp
+        const waFloatingTooltipEl = document.getElementById('waFloatingTooltip');
+        const waTooltipCloseBtn = document.getElementById('waTooltipClose');
+        const waFloatingBtnEl = document.getElementById('waFloatingBtn');
+        const WA_TOOLTIP_DISMISSED_KEY = 'divcode-wa-tooltip-dismissed';
+        let waTooltipDismissed = false;
+
+        try {
+          waTooltipDismissed = sessionStorage.getItem(WA_TOOLTIP_DISMISSED_KEY) === '1';
+        } catch (e) {
+          waTooltipDismissed = false;
+        }
+
+        function dismissWaTooltip() {
+          if (!waFloatingTooltipEl) return;
+          waFloatingTooltipEl.classList.remove('is-visible');
+          waTooltipDismissed = true;
+          try {
+            sessionStorage.setItem(WA_TOOLTIP_DISMISSED_KEY, '1');
+          } catch (e) {
+            // Ignora errores si sessionStorage está restringido
+          }
+        }
+
+        // Sonido táctil sutil y profesional con Web Audio API al pulsar .wa-floating-btn
+        let waAudioCtx = null;
+        function playWaFloatingClickSound() {
+          try {
+            const AudioCtx = window.AudioContext || window.webkitAudioContext;
+            if (!AudioCtx) return;
+
+            if (!waAudioCtx || waAudioCtx.state === 'closed') {
+              waAudioCtx = new AudioCtx();
+            }
+            if (waAudioCtx.state === 'suspended') {
+              waAudioCtx.resume().catch(() => {});
+            }
+
+            const now = waAudioCtx.currentTime;
+
+            // Cuerpo táctil suave (caída rápida de frecuencia tipo micro-switch)
+            const bodyOsc = waAudioCtx.createOscillator();
+            const bodyGain = waAudioCtx.createGain();
+            bodyOsc.type = 'triangle';
+            bodyOsc.frequency.setValueAtTime(520, now);
+            bodyOsc.frequency.exponentialRampToValueAtTime(160, now + 0.036);
+
+            bodyGain.gain.setValueAtTime(0.0001, now);
+            bodyGain.gain.linearRampToValueAtTime(0.11, now + 0.003);
+            bodyGain.gain.exponentialRampToValueAtTime(0.0001, now + 0.044);
+
+            bodyOsc.connect(bodyGain);
+            bodyGain.connect(waAudioCtx.destination);
+            bodyOsc.start(now);
+            bodyOsc.stop(now + 0.048);
+
+            // Matiz agudo ultracorto para sensación de clic limpio
+            const clickOsc = waAudioCtx.createOscillator();
+            const clickGain = waAudioCtx.createGain();
+            clickOsc.type = 'sine';
+            clickOsc.frequency.setValueAtTime(1450, now);
+            clickOsc.frequency.exponentialRampToValueAtTime(720, now + 0.015);
+
+            clickGain.gain.setValueAtTime(0.0001, now);
+            clickGain.gain.linearRampToValueAtTime(0.04, now + 0.002);
+            clickGain.gain.exponentialRampToValueAtTime(0.0001, now + 0.018);
+
+            clickOsc.connect(clickGain);
+            clickGain.connect(waAudioCtx.destination);
+            clickOsc.start(now);
+            clickOsc.stop(now + 0.02);
+          } catch (e) {
+            // Silencioso si el navegador restringe Web Audio
+          }
+        }
+
+        document.querySelectorAll('.wa-floating-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            playWaFloatingClickSound();
+          });
+        });
+
+        if (waFloatingTooltipEl) {
+          if (!waTooltipDismissed) {
+            window.setTimeout(() => {
+              if (!waTooltipDismissed) {
+                waFloatingTooltipEl.classList.add('is-visible');
+              }
+            }, 3800);
+          }
+
+          if (waTooltipCloseBtn) {
+            waTooltipCloseBtn.addEventListener('click', (event) => {
+              event.stopPropagation();
+              dismissWaTooltip();
+            });
+          }
+
+          if (waFloatingBtnEl) {
+            waFloatingBtnEl.addEventListener('click', dismissWaTooltip);
+          }
+
+          const waTooltipLink = waFloatingTooltipEl.querySelector('.wa-floating-tooltip__link');
+          if (waTooltipLink) {
+            waTooltipLink.addEventListener('click', dismissWaTooltip);
+          }
+        }
+
+        // Cierra automáticamente el menú hamburguesa en mobile al hacer clic en un enlace
+        const navbarCollapseEl = document.getElementById('navbarMain');
+        if (navbarCollapseEl && typeof bootstrap !== 'undefined') {
+          const navLinks = navbarCollapseEl.querySelectorAll('.nav-link, .btn-neon');
+          navLinks.forEach((item) => {
+            item.addEventListener('click', () => {
+              if (navbarCollapseEl.classList.contains('show')) {
+                const collapseInstance = bootstrap.Collapse.getOrCreateInstance(navbarCollapseEl);
+                collapseInstance.hide();
+              }
+            });
+          });
+        }
+
+        // Año dinámico en el footer
+        const yearEl = document.getElementById('currentYear');
+        if (yearEl) {
+          yearEl.textContent = String(new Date().getFullYear());
+        }
+
+        // =================================================================
+        // EFECTO DE SCROLL SUAVE Y SCROLL-SPY EN EL MENÚ DE NAVEGACIÓN
+        // =================================================================
+        const navbarEl = document.querySelector('.navbar-divcode');
+        const navScrollProgressBarEl = document.getElementById('navScrollProgressBar');
+        const navSpyListEl = document.getElementById('navbarSpyList');
+        const navSpyIndicatorEl = document.getElementById('navSpyIndicator');
+        const navMenuLinks = Array.from(document.querySelectorAll('.navbar-divcode .nav-link[href^="#"]'));
+        const SCROLL_MILESTONES = [25, 50, 75, 100];
+        const firedScrollMilestones = new Set();
+        let activeScrollFrame = null;
+        let currentActiveNavId = '';
+
+        function updateScrollProgress() {
+          const maxScroll = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+          const progress = maxScroll > 0 ? Math.min(1, Math.max(0, window.scrollY / maxScroll)) : 0;
+
+          if (navScrollProgressBarEl) {
+            navScrollProgressBarEl.style.transform = `scaleX(${progress.toFixed(4)})`;
+            navScrollProgressBarEl.style.opacity = progress > 0.002 ? '1' : '0';
+          }
+
+          // Eventos de profundidad de scroll en GA4 (25%, 50%, 75%, 100%)
+          if (maxScroll > 0 && typeof window.gtag === 'function') {
+            const percentScrolled = Math.min(100, Math.round(progress * 100));
+            const currentLang = document.documentElement.getAttribute('lang') || 'es';
+            SCROLL_MILESTONES.forEach((milestone) => {
+              if (percentScrolled >= milestone && !firedScrollMilestones.has(milestone)) {
+                firedScrollMilestones.add(milestone);
+                window.gtag('event', 'scroll_depth', {
+                  event_category: 'engagement',
+                  event_label: `${milestone}%`,
+                  percent_scrolled: milestone,
+                  section_id: currentActiveNavId || 'inicio',
+                  language: currentLang
+                });
+              }
+            });
+          }
+        }
+
+        function syncNavSpyIndicator(targetLink) {
+          if (!navSpyListEl || !navSpyIndicatorEl) return;
+          const activeLink = targetLink || navMenuLinks.find((item) => item.classList.contains('active'));
+          if (!activeLink || window.innerWidth < 992) {
+            navSpyIndicatorEl.style.opacity = '0';
+            return;
+          }
+
+          const listRect = navSpyListEl.getBoundingClientRect();
+          const linkRect = activeLink.getBoundingClientRect();
+          const horizontalPad = parseFloat(window.getComputedStyle(activeLink).paddingLeft) || 10;
+          const indicatorWidth = Math.max(16, linkRect.width - horizontalPad * 2);
+          const indicatorOffset = linkRect.left - listRect.left + horizontalPad;
+
+          navSpyIndicatorEl.style.width = `${indicatorWidth}px`;
+          navSpyIndicatorEl.style.transform = `translate3d(${indicatorOffset}px, 0, 0)`;
+          navSpyIndicatorEl.style.opacity = '1';
+        }
+
+        function setActiveNavLink(targetId) {
+          if (currentActiveNavId === targetId) return;
+          currentActiveNavId = targetId;
+
+          let matchedLink = null;
+          navMenuLinks.forEach((navLink) => {
+            const matches = navLink.getAttribute('href') === `#${targetId}`;
+            navLink.classList.toggle('active', matches);
+            if (matches) {
+              matchedLink = navLink;
+              navLink.setAttribute('aria-current', 'location');
+            } else {
+              navLink.removeAttribute('aria-current');
+            }
+          });
+
+          syncNavSpyIndicator(matchedLink);
+        }
+
+        function getNavbarHeight() {
+          if (!navbarEl) return 72;
+          // Mide solo la barra superior fija sin contar el panel desplegado en móvil
+          const brandEl = navbarEl.querySelector('.navbar-brand-divcode');
+          return brandEl ? Math.max(66, brandEl.getBoundingClientRect().height + 24) : 72;
+        }
+
+        function cancelActiveScroll() {
+          if (activeScrollFrame !== null) {
+            cancelAnimationFrame(activeScrollFrame);
+            activeScrollFrame = null;
+          }
+        }
+
+        function smoothScrollToTarget(targetEl, targetId) {
+          const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          const navOffset = getNavbarHeight();
+          const startY = window.scrollY;
+          const rawTargetY = targetEl.getBoundingClientRect().top + startY - navOffset;
+          const maxScroll = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+          const destinationY = Math.max(0, Math.min(rawTargetY, maxScroll));
+
+          // Destello sutil superior en la sección destino
+          targetEl.classList.remove('is-scroll-target');
+          void targetEl.offsetWidth;
+          targetEl.classList.add('is-scroll-target');
+
+          if (reducedMotion || Math.abs(destinationY - startY) < 4) {
+            window.scrollTo({ top: destinationY, behavior: 'instant' });
+            return;
+          }
+
+          cancelActiveScroll();
+
+          const distance = destinationY - startY;
+          const duration = Math.min(820, Math.max(480, Math.abs(distance) * 0.35));
+          let startTime = null;
+
+          // Curva easeInOutCubic para aceleración y frenado suave
+          function easeInOutCubic(t) {
+            return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+          }
+
+          function step(timestamp) {
+            if (startTime === null) startTime = timestamp;
+            const elapsed = timestamp - startTime;
+            const progress = Math.min(1, elapsed / duration);
+            const eased = easeInOutCubic(progress);
+
+            window.scrollTo({
+              top: startY + distance * eased,
+              behavior: 'instant'
+            });
+
+            if (progress < 1) {
+              activeScrollFrame = requestAnimationFrame(step);
+            } else {
+              activeScrollFrame = null;
+              updateScrollState();
+              if (typeof AOS !== 'undefined') {
+                AOS.refresh();
+              }
+            }
+          }
+
+          activeScrollFrame = requestAnimationFrame(step);
+
+          if (targetId && history.replaceState) {
+            history.replaceState(null, '', `#${targetId}`);
+          }
+        }
+
+        // Permite al usuario interrumpir el scroll animado si mueve la rueda o toca la pantalla
+        window.addEventListener('wheel', cancelActiveScroll, { passive: true });
+        window.addEventListener('touchstart', cancelActiveScroll, { passive: true });
+
+        // Intercepta clics en enlaces internos (#inicio, #nosotros, #soluciones, etc.)
+        document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+          anchor.addEventListener('click', (event) => {
+            const href = anchor.getAttribute('href');
+            if (!href || href === '#') return;
+
+            const targetId = href.slice(1);
+            const targetEl = document.getElementById(targetId);
+            if (!targetEl) return;
+
+            event.preventDefault();
+            setActiveNavLink(targetId);
+
+            // Si el menú móvil está abierto, lo cerramos suavemente
+            if (navbarCollapseEl && navbarCollapseEl.classList.contains('show') && typeof bootstrap !== 'undefined') {
+              const collapseInstance = bootstrap.Collapse.getOrCreateInstance(navbarCollapseEl);
+              collapseInstance.hide();
+            }
+
+            smoothScrollToTarget(targetEl, targetId);
+          });
+        });
+
+        // Sincroniza el enlace activo del menú (scroll-spy) y la sombra del navbar al hacer scroll
+        const trackedSections = navMenuLinks
+          .map((link) => {
+            const id = (link.getAttribute('href') || '').slice(1);
+            return id ? document.getElementById(id) : null;
+          })
+          .filter(Boolean);
+
+        let scrollSpyTicking = false;
+
+        function updateScrollState() {
+          scrollSpyTicking = false;
+          if (navbarEl) {
+            navbarEl.classList.toggle('is-scrolled', window.scrollY > 16);
+          }
+          updateScrollProgress();
+
+          if (!trackedSections.length) return;
+
+          const navBottomOffset = getNavbarHeight() + 56;
+          const nearPageBottom =
+            window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 40;
+
+          let currentId = trackedSections[0].id;
+          if (nearPageBottom) {
+            currentId = trackedSections[trackedSections.length - 1].id;
+          } else {
+            trackedSections.forEach((sec) => {
+              if (sec.getBoundingClientRect().top <= navBottomOffset) {
+                currentId = sec.id;
+              }
+            });
+          }
+
+          if (activeScrollFrame === null) {
+            setActiveNavLink(currentId);
+          }
+        }
+
+        function scheduleScrollSpyUpdate() {
+          if (!scrollSpyTicking) {
+            scrollSpyTicking = true;
+            requestAnimationFrame(updateScrollState);
+          }
+        }
+
+        updateScrollState();
+        window.addEventListener('scroll', scheduleScrollSpyUpdate, { passive: true });
+        window.addEventListener(
+          'resize',
+          () => {
+            syncNavSpyIndicator();
+            updateScrollProgress();
+          },
+          { passive: true }
+        );
+        if (document.fonts && document.fonts.ready) {
+          document.fonts.ready.then(() => {
+            syncNavSpyIndicator();
+            updateScrollProgress();
+          });
+        }
+
+        // Recalcula progreso de lectura y registra apertura de Preguntas Frecuentes en GA4
+        document.querySelectorAll('.accordion-collapse').forEach((collapseEl, faqIndex) => {
+          collapseEl.addEventListener('shown.bs.collapse', () => {
+            updateScrollProgress();
+
+            if (typeof window.gtag === 'function') {
+              const itemEl = collapseEl.closest('.accordion-item');
+              const btnEl = itemEl ? itemEl.querySelector('.accordion-button') : null;
+              const questionKey = btnEl ? btnEl.getAttribute('data-i18n') || '' : '';
+              const questionText = btnEl
+                ? (btnEl.textContent || '').replace(/\s+/g, ' ').trim()
+                : collapseEl.id;
+              const currentLang = document.documentElement.getAttribute('lang') || 'es';
+
+              window.gtag('event', 'faq_interaction', {
+                event_category: 'engagement',
+                event_label: questionText,
+                faq_id: collapseEl.id || `faq_${faqIndex + 1}`,
+                faq_key: questionKey,
+                faq_index: faqIndex + 1,
+                action: 'expand',
+                language: currentLang
+              });
+            }
+          });
+
+          collapseEl.addEventListener('hidden.bs.collapse', () => {
+            updateScrollProgress();
+          });
+        });
+
+        // =================================================================
+        // SISTEMA COMBINADO DE ANIMACIONES AL SCROLLEAR (UNA VEZ POR ELEMENTO)
+        // =================================================================
+        const animatedTitles = document.querySelectorAll('.dc-title-reveal, .dc-kicker-reveal');
+        const scrollAnimatedElements = document.querySelectorAll('[data-dc-anim]');
+        const allRevealTargets = Array.from(new Set([...animatedTitles, ...scrollAnimatedElements]));
+        const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        scrollAnimatedElements.forEach((el) => {
+          const delayMs = parseInt(el.getAttribute('data-dc-delay') || '0', 10);
+          if (!Number.isNaN(delayMs) && delayMs > 0) {
+            el.style.setProperty('--dc-anim-delay', `${delayMs}ms`);
+          }
+        });
+
+        let pendingRevealCount = allRevealTargets.length;
+
+        const markRevealVisible = (el) => {
+          if (!el || el.dataset.dcRevealed === '1') return false;
+          el.dataset.dcRevealed = '1';
+          pendingRevealCount = Math.max(0, pendingRevealCount - 1);
+
+          if (el.matches('.dc-title-reveal, .dc-kicker-reveal')) {
+            el.classList.add('is-title-visible');
+          }
+          if (el.hasAttribute('data-dc-anim')) {
+            el.classList.add('is-inview');
+          }
+          return true;
+        };
+
+        if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+          allRevealTargets.forEach(markRevealVisible);
+        } else {
+          const revealObserver = new IntersectionObserver(
+            (entries, observer) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting || entry.intersectionRatio > 0) {
+                  markRevealVisible(entry.target);
+                  observer.unobserve(entry.target);
+                }
+              });
+
+              if (pendingRevealCount === 0) {
+                observer.disconnect();
+              }
+            },
+            {
+              threshold: 0.1,
+              rootMargin: '0px 0px -40px 0px'
+            }
+          );
+
+          allRevealTargets.forEach((el) => revealObserver.observe(el));
+
+          // Dispara de inmediato el Hero inicial y los elementos ya visibles en pantalla
+          requestAnimationFrame(() => {
+            const heroAnimated = document.querySelectorAll(
+              '#inicio .dc-title-reveal, #inicio .dc-kicker-reveal, #inicio [data-dc-anim]'
+            );
+            heroAnimated.forEach((el) => {
+              if (markRevealVisible(el)) {
+                revealObserver.unobserve(el);
+              }
+            });
+
+            const viewportBottom = window.innerHeight || document.documentElement.clientHeight || 800;
+            allRevealTargets.forEach((el) => {
+              if (el.dataset.dcRevealed === '1') return;
+              const rect = el.getBoundingClientRect();
+              if (rect.top < viewportBottom * 0.94 && rect.bottom > 0) {
+                if (markRevealVisible(el)) {
+                  revealObserver.unobserve(el);
+                }
+              }
+            });
+
+            if (pendingRevealCount === 0) {
+              revealObserver.disconnect();
+            }
+          });
+        }
+
+        // =================================================================
+        // CARRUSEL AUTOMÁTICO DE TESTIMONIOS (7 TESTIMONIOS · 3 VISIBLES)
+        // =================================================================
+        const testimonialsCarouselEl = document.getElementById('testimonialsCarousel');
+        const testimonialsTrack = document.getElementById('testimonialsTrack');
+        const testimonialsPrevBtn = document.getElementById('testimonialsPrevBtn');
+        const testimonialsNextBtn = document.getElementById('testimonialsNextBtn');
+        const testimonialIndicators = Array.from(document.querySelectorAll('.testimonial-indicator-btn'));
+
+        if (testimonialsCarouselEl && testimonialsTrack) {
+          const originalSlides = Array.from(testimonialsTrack.children);
+          const totalTestimonials = originalSlides.length;
+          const cloneCount = Math.min(3, totalTestimonials);
+
+          // Clona las primeras tarjetas al final para transición continua sin cortes
+          for (let i = 0; i < cloneCount; i += 1) {
+            const clone = originalSlides[i].cloneNode(true);
+            clone.setAttribute('aria-hidden', 'true');
+            clone.classList.add('is-clone');
+            testimonialsTrack.appendChild(clone);
+          }
+
+          let currentIndex = 0;
+          let autoPlayId = null;
+          let isTransitioning = false;
+          let touchStartX = 0;
+
+          const getStepSizePx = () => {
+            const firstSlide = testimonialsTrack.children[0];
+            if (!firstSlide) return 0;
+            const slideWidth = firstSlide.getBoundingClientRect().width;
+            const styles = window.getComputedStyle(testimonialsTrack);
+            const gapPx = parseFloat(styles.columnGap || styles.gap || '24') || 24;
+            return slideWidth + gapPx;
+          };
+
+          const updateIndicators = (index) => {
+            const normalized = ((index % totalTestimonials) + totalTestimonials) % totalTestimonials;
+            testimonialIndicators.forEach((btn, idx) => {
+              const active = idx === normalized;
+              btn.classList.toggle('is-active', active);
+              if (active) {
+                btn.setAttribute('aria-current', 'true');
+              } else {
+                btn.removeAttribute('aria-current');
+              }
+            });
+          };
+
+          const applyTrackTransform = (index, animate) => {
+            const stepPx = getStepSizePx();
+            if (!animate || prefersReducedMotion) {
+              testimonialsTrack.style.transition = 'none';
+            } else {
+              testimonialsTrack.style.transition = '';
+            }
+            testimonialsTrack.style.transform = `translate3d(${-index * stepPx}px, 0, 0)`;
+            if (!animate || prefersReducedMotion) {
+              void testimonialsTrack.offsetWidth;
+              testimonialsTrack.style.transition = '';
+            }
+          };
+
+          let transitionSafetyTimer = null;
+
+          const finalizeTrackLoop = () => {
+            isTransitioning = false;
+            if (transitionSafetyTimer !== null) {
+              window.clearTimeout(transitionSafetyTimer);
+              transitionSafetyTimer = null;
+            }
+            if (currentIndex >= totalTestimonials) {
+              currentIndex = 0;
+              applyTrackTransform(0, false);
+              updateIndicators(0);
+            }
+          };
+
+          const goToSlide = (targetIndex, animate = true) => {
+            if (prefersReducedMotion) {
+              currentIndex = ((targetIndex % totalTestimonials) + totalTestimonials) % totalTestimonials;
+              applyTrackTransform(currentIndex, false);
+              updateIndicators(currentIndex);
+              return;
+            }
+
+            if (isTransitioning) return;
+            currentIndex = targetIndex;
+            isTransitioning = animate;
+            if (transitionSafetyTimer !== null) {
+              window.clearTimeout(transitionSafetyTimer);
+            }
+            if (animate) {
+              transitionSafetyTimer = window.setTimeout(finalizeTrackLoop, 720);
+            }
+            applyTrackTransform(currentIndex, animate);
+            updateIndicators(currentIndex);
+          };
+
+          const goNext = () => {
+            if (prefersReducedMotion) {
+              goToSlide(currentIndex + 1, false);
+              return;
+            }
+            if (currentIndex >= totalTestimonials) {
+              applyTrackTransform(0, false);
+              currentIndex = 0;
+            }
+            goToSlide(currentIndex + 1, true);
+          };
+
+          const goPrev = () => {
+            if (prefersReducedMotion) {
+              goToSlide(currentIndex - 1, false);
+              return;
+            }
+            if (currentIndex <= 0) {
+              currentIndex = totalTestimonials;
+              applyTrackTransform(currentIndex, false);
+            }
+            goToSlide(currentIndex - 1, true);
+          };
+
+          testimonialsTrack.addEventListener('transitionend', (event) => {
+            if (event.target !== testimonialsTrack || event.propertyName !== 'transform') return;
+            finalizeTrackLoop();
+          });
+
+          const stopAutoPlay = () => {
+            if (autoPlayId !== null) {
+              window.clearInterval(autoPlayId);
+              autoPlayId = null;
+            }
+          };
+
+          const startAutoPlay = () => {
+            if (prefersReducedMotion) return;
+            stopAutoPlay();
+            autoPlayId = window.setInterval(() => {
+              if (!document.hidden) {
+                goNext();
+              }
+            }, 4200);
+          };
+
+          if (testimonialsNextBtn) {
+            testimonialsNextBtn.addEventListener('click', () => {
+              goNext();
+              startAutoPlay();
+            });
+          }
+
+          if (testimonialsPrevBtn) {
+            testimonialsPrevBtn.addEventListener('click', () => {
+              goPrev();
+              startAutoPlay();
+            });
+          }
+
+          testimonialIndicators.forEach((btn) => {
+            btn.addEventListener('click', () => {
+              const target = Number.parseInt(btn.getAttribute('data-slide-index') || '0', 10);
+              if (Number.isFinite(target)) {
+                isTransitioning = false;
+                goToSlide(target, true);
+                startAutoPlay();
+              }
+            });
+          });
+
+          testimonialsCarouselEl.addEventListener('mouseenter', stopAutoPlay);
+          testimonialsCarouselEl.addEventListener('mouseleave', startAutoPlay);
+          testimonialsCarouselEl.addEventListener('focusin', stopAutoPlay);
+          testimonialsCarouselEl.addEventListener('focusout', () => {
+            if (!testimonialsCarouselEl.contains(document.activeElement)) {
+              startAutoPlay();
+            }
+          });
+
+          testimonialsCarouselEl.addEventListener(
+            'touchstart',
+            (e) => {
+              if (e.changedTouches && e.changedTouches[0]) {
+                touchStartX = e.changedTouches[0].clientX;
+                stopAutoPlay();
+              }
+            },
+            { passive: true }
+          );
+
+          testimonialsCarouselEl.addEventListener(
+            'touchend',
+            (e) => {
+              if (e.changedTouches && e.changedTouches[0]) {
+                const diffX = e.changedTouches[0].clientX - touchStartX;
+                if (Math.abs(diffX) >= 45) {
+                  if (diffX < 0) goNext();
+                  else goPrev();
+                }
+                startAutoPlay();
+              }
+            },
+            { passive: true }
+          );
+
+          let resizeFrame = null;
+          window.addEventListener('resize', () => {
+            if (resizeFrame !== null) cancelAnimationFrame(resizeFrame);
+            resizeFrame = requestAnimationFrame(() => {
+              applyTrackTransform(currentIndex % totalTestimonials, false);
+            });
+          });
+
+          applyTrackTransform(0, false);
+          startAutoPlay();
+        }
+
+        // =================================================================
+        // PARTÍCULAS SUTILES EN EL HERO (CANVAS CONSTELLATION LIVIANO)
+        // =================================================================
+        const heroSectionEl = document.getElementById('inicio');
+        const particlesCanvas = document.getElementById('heroParticlesCanvas');
+
+        if (heroSectionEl && particlesCanvas && particlesCanvas.getContext) {
+          const ctx = particlesCanvas.getContext('2d');
+          if (ctx) {
+            let width = 0;
+            let height = 0;
+            let dpr = 1;
+            let particles = [];
+            let rafId = null;
+            let isHeroInView = true;
+            const pointer = { x: 0, y: 0, active: false };
+
+            const createParticles = () => {
+              const area = width * height;
+              const targetCount = width < 768 ? Math.min(24, Math.max(14, Math.round(area / 22000))) : Math.min(46, Math.max(24, Math.round(area / 24000)));
+              particles = Array.from({ length: targetCount }, (_, i) => ({
+                x: Math.random() * width,
+                y: Math.random() * height,
+                vx: (Math.random() - 0.5) * 0.42,
+                vy: (Math.random() - 0.5) * 0.42,
+                radius: i % 3 === 0 ? 1.85 : 1.25,
+                isNeon: i % 3 === 0,
+                alpha: i % 3 === 0 ? 0.42 : 0.24
+              }));
+            };
+
+            const resizeCanvas = () => {
+              const rect = heroSectionEl.getBoundingClientRect();
+              width = Math.max(1, Math.floor(rect.width));
+              height = Math.max(1, Math.floor(rect.height));
+              dpr = Math.min(window.devicePixelRatio || 1, 2);
+              particlesCanvas.width = Math.floor(width * dpr);
+              particlesCanvas.height = Math.floor(height * dpr);
+              ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+              createParticles();
+            };
+
+            const drawFrame = (shouldStep) => {
+              ctx.clearRect(0, 0, width, height);
+              const maxDist = width < 768 ? 105 : 132;
+              const maxDistSq = maxDist * maxDist;
+
+              for (let i = 0; i < particles.length; i += 1) {
+                const p = particles[i];
+
+                if (shouldStep) {
+                  p.x += p.vx;
+                  p.y += p.vy;
+
+                  if (p.x < 0 || p.x > width) p.vx *= -1;
+                  if (p.y < 0 || p.y > height) p.vy *= -1;
+                  p.x = Math.max(0, Math.min(width, p.x));
+                  p.y = Math.max(0, Math.min(height, p.y));
+                }
+
+                // Líneas sutiles entre partículas cercanas
+                for (let j = i + 1; j < particles.length; j += 1) {
+                  const q = particles[j];
+                  const dx = p.x - q.x;
+                  const dy = p.y - q.y;
+                  const distSq = dx * dx + dy * dy;
+                  if (distSq < maxDistSq) {
+                    const ratio = 1 - Math.sqrt(distSq) / maxDist;
+                    const lineAlpha = ratio * (p.isNeon || q.isNeon ? 0.14 : 0.08);
+                    ctx.beginPath();
+                    ctx.moveTo(p.x, p.y);
+                    ctx.lineTo(q.x, q.y);
+                    ctx.strokeStyle =
+                      p.isNeon || q.isNeon
+                        ? `rgba(132, 245, 22, ${lineAlpha.toFixed(3)})`
+                        : `rgba(255, 255, 255, ${lineAlpha.toFixed(3)})`;
+                    ctx.lineWidth = 0.85;
+                    ctx.stroke();
+                  }
+                }
+
+                // Conexión interactiva sutil con el puntero
+                if (pointer.active && shouldStep) {
+                  const mdx = p.x - pointer.x;
+                  const mdy = p.y - pointer.y;
+                  const mDistSq = mdx * mdx + mdy * mdy;
+                  const pointerRadius = 150;
+                  if (mDistSq < pointerRadius * pointerRadius) {
+                    const pRatio = 1 - Math.sqrt(mDistSq) / pointerRadius;
+                    ctx.beginPath();
+                    ctx.moveTo(p.x, p.y);
+                    ctx.lineTo(pointer.x, pointer.y);
+                    ctx.strokeStyle = `rgba(132, 245, 22, ${(pRatio * 0.2).toFixed(3)})`;
+                    ctx.lineWidth = 0.9;
+                    ctx.stroke();
+                  }
+                }
+
+                // Nodo de partícula
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+                ctx.fillStyle = p.isNeon
+                  ? `rgba(132, 245, 22, ${p.alpha})`
+                  : `rgba(255, 255, 255, ${p.alpha})`;
+                ctx.fill();
+              }
+            };
+
+            const tick = () => {
+              if (!isHeroInView || document.hidden || prefersReducedMotion) {
+                rafId = null;
+                return;
+              }
+              drawFrame(true);
+              rafId = requestAnimationFrame(tick);
+            };
+
+            const startParticles = () => {
+              if (prefersReducedMotion) {
+                drawFrame(false);
+                return;
+              }
+              if (rafId === null && isHeroInView && !document.hidden) {
+                rafId = requestAnimationFrame(tick);
+              }
+            };
+
+            const stopParticles = () => {
+              if (rafId !== null) {
+                cancelAnimationFrame(rafId);
+                rafId = null;
+              }
+            };
+
+            resizeCanvas();
+            startParticles();
+
+            heroSectionEl.addEventListener('mousemove', (event) => {
+              const rect = heroSectionEl.getBoundingClientRect();
+              pointer.x = event.clientX - rect.left;
+              pointer.y = event.clientY - rect.top;
+              pointer.active = true;
+            });
+
+            heroSectionEl.addEventListener('mouseleave', () => {
+              pointer.active = false;
+            });
+
+            if ('IntersectionObserver' in window) {
+              const heroParticleObserver = new IntersectionObserver(
+                (entries) => {
+                  entries.forEach((entry) => {
+                    isHeroInView = entry.isIntersecting;
+                    if (isHeroInView) {
+                      startParticles();
+                    } else {
+                      stopParticles();
+                    }
+                  });
+                },
+                { threshold: 0.05 }
+              );
+              heroParticleObserver.observe(heroSectionEl);
+            }
+
+            document.addEventListener('visibilitychange', () => {
+              if (document.hidden) {
+                stopParticles();
+              } else {
+                startParticles();
+              }
+            });
+
+            let particleResizeTimer = null;
+            window.addEventListener('resize', () => {
+              if (particleResizeTimer !== null) window.clearTimeout(particleResizeTimer);
+              particleResizeTimer = window.setTimeout(() => {
+                resizeCanvas();
+                if (prefersReducedMotion) drawFrame(false);
+              }, 160);
+            });
+          }
+        }
+
+        if (marketingChartEl) {
+          if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+            marketingChartAnimatedOnce = true;
+            renderMarketingChart('static');
+          } else {
+            renderMarketingChart('baseline');
+            const chartObserver = new IntersectionObserver(
+              (entries, observer) => {
+                entries.forEach((entry) => {
+                  if (entry.isIntersecting && !marketingChartAnimatedOnce) {
+                    marketingChartAnimatedOnce = true;
+                    renderMarketingChart('animate');
+                    observer.unobserve(entry.target);
+                  }
+                });
+              },
+              {
+                threshold: 0.18,
+                rootMargin: '0px 0px -24px 0px'
+              }
+            );
+            chartObserver.observe(marketingChartEl);
+          }
+        }
+
+        const currentLangForSeo = document.documentElement.getAttribute('lang') === 'en' ? 'en' : 'es';
+        syncSeoUrls(currentLangForSeo);
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', () => {
+            syncSeoUrls(document.documentElement.getAttribute('lang') === 'en' ? 'en' : 'es');
+          });
+        }
+      })();
+    </script>
+
+    <!-- =====================================================================
+         DATOS ESTRUCTURADOS SEO LOCAL Y SERVICIOS (SCHEMA.ORG JSON-LD)
+         Editá teléfono, dirección o redes reales para optimizar el SEO local.
+    ====================================================================== -->
+    <script type="application/ld+json" id="divcodeLocalBusinessSchema">
+      {
+        "@context": "https://schema.org",
+        "@type": ["LocalBusiness", "ProfessionalService"],
+        "@id": "https://divcode.com.ar/#organization",
+        "name": "DIVCODE",
+        "url": "https://divcode.com.ar/",
+        "description": "Agencia de desarrollo web y marketing digital en Mendoza, Argentina. Creamos sitios web, tiendas online y estrategias digitales enfocadas en resultados.",
+        "image": "https://divcode.com.ar/assets/aistudio/divcode-portada_db6c2a52.webp",
+        "logo": "https://divcode.com.ar/assets/aistudio/divcode-logo_41ca1d5f.png",
+        "email": "hola@divcode.com.ar",
+        "telephone": "+54-9-263-438-3190",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Mendoza",
+          "addressRegion": "Mendoza",
+          "addressCountry": "AR"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -32.8895,
+          "longitude": -68.8458
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "09:00",
+            "closes": "18:00"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "telephone": "+54-9-263-438-3190",
+          "email": "hola@divcode.com.ar",
+          "areaServed": ["AR", "Mendoza"],
+          "availableLanguage": ["Spanish", "English"]
+        },
+        "areaServed": [
+          {
+            "@type": "AdministrativeArea",
+            "name": "Mendoza, Argentina"
+          },
+          {
+            "@type": "Country",
+            "name": "Argentina"
+          }
+        ],
+        "sameAs": [
+          "https://instagram.com/",
+          "https://linkedin.com/"
+        ],
+        "knowsAbout": [
+          "Desarrollo Web",
+          "Landing Pages de Alta Conversión",
+          "Web Institucional y Corporativa",
+          "Tienda Online E-commerce",
+          "Marketing Digital",
+          "Meta Ads",
+          "Google Ads",
+          "SEO Técnico"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Soluciones Web y Planes de Marketing Digital",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Landing page de alta conversión",
+                "serviceType": "Diseño y desarrollo de landing pages",
+                "description": "Página enfocada en captación de leads, integración con WhatsApp y optimización para campañas en Meta Ads y Google Ads."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Web institucional y corporativa",
+                "serviceType": "Desarrollo web corporativo",
+                "description": "Sitio web multipágina con SEO técnico base, arquitectura de servicios y diseño escalable para empresas y profesionales."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Tienda online e-commerce",
+                "serviceType": "Desarrollo de tiendas online",
+                "description": "E-commerce autoadministrable con catálogo organizado, pasarelas de pago argentinas y gestión integrada de envíos."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Plan Impulso Digital",
+                "serviceType": "Marketing digital inicial",
+                "description": "Gestión inicial de campañas en Meta Ads o Google Ads, optimización de perfil comercial y reportes mensuales."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Plan Crecimiento 360",
+                "serviceType": "Marketing digital multicanal",
+                "description": "Estrategia combinada de Meta Ads y Google Ads con seguimiento de conversiones, SEO on-page y optimización quincenal."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Plan Escala & Performance",
+                "serviceType": "Performance marketing y CRO",
+                "description": "Estrategia full-funnel con testeo A/B continuo, analítica avanzada en GA4 y optimización de tasa de conversión."
+              }
+            }
+          ]
+        }
+      }
+    </script>
+
+    <!-- =====================================================================
+         DATOS ESTRUCTURADOS DE SITIO Y PÁGINA WEB (SCHEMA.ORG: WebSite + WebPage)
+    ====================================================================== -->
+    <script type="application/ld+json" id="divcodeWebSiteSchema">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://divcode.com.ar/#website",
+            "name": "DIVCODE",
+            "url": "https://divcode.com.ar/",
+            "inLanguage": ["es-AR", "en"],
+            "publisher": {
+              "@id": "https://divcode.com.ar/#organization"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://divcode.com.ar/#webpage",
+            "url": "https://divcode.com.ar/",
+            "name": "DIVCODE | Desarrollo Web y Marketing Digital en Mendoza",
+            "description": "Creamos sitios web, tiendas online y estrategias de marketing digital que convierten visitas en clientes. Consultá con nuestra agencia en Mendoza.",
+            "inLanguage": "es-AR",
+            "isPartOf": {
+              "@id": "https://divcode.com.ar/#website"
+            },
+            "about": {
+              "@id": "https://divcode.com.ar/#organization"
+            },
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "https://divcode.com.ar/assets/aistudio/divcode-portada_db6c2a52.webp"
+            }
+          }
+        ]
+      }
+    </script>
+
+    <!-- =====================================================================
+         DATOS ESTRUCTURADOS SEO PARA PREGUNTAS FRECUENTES (SCHEMA.ORG: FAQPage)
+         Sincronizado con las 6 preguntas frecuentes visibles de la sección #faq.
+    ====================================================================== -->
+    <script type="application/ld+json" id="divcodeFaqSchema">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": "https://divcode.com.ar/#faq",
+        "name": "Preguntas frecuentes sobre desarrollo web y marketing digital",
+        "url": "https://divcode.com.ar/#faq",
+        "inLanguage": "es-AR",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Cuánto tiempo demora el desarrollo de un sitio web?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Una landing page suele estar lista entre 10 y 15 días hábiles una vez definido el contenido. Una web institucional o tienda online demora entre 3 y 5 semanas según las integraciones requeridas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo se definen los precios de los planes y sitios web?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Trabajamos con presupuestos personalizados según el alcance real de tu negocio. Después de una breve charla por WhatsApp te enviamos una propuesta detallada, clara y sin costos ocultos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Trabajan solo con empresas de Mendoza?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nuestra base está en Mendoza, Argentina, pero acompañamos a clientes de todo el país y el exterior con reuniones virtuales, seguimiento ágil y comunicación directa."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿La inversión en pauta publicitaria está incluida en los planes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. El presupuesto publicitario que se abona directamente a Meta Ads o Google Ads se define aparte según tus metas y se paga directo desde tu cuenta publicitaria para total transparencia."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué pasa después de lanzar la web? ¿Incluye soporte?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Entregamos tu sitio funcionando con capacitación para que puedas gestionarlo y ofrecemos planes de soporte técnico, actualizaciones y optimización continua."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Puedo contratar solo el desarrollo web o solo marketing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Por supuesto. Podés iniciar con tu sitio web a medida y sumar marketing digital más adelante, o viceversa, si ya contás con una web que convierte bien."
+            }
+          }
+        ]
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "DIVCODE - Desarrollo Web y Marketing Digital",
+  "description": "Agencia de desarrollo web y marketing digital en Mendoza, Argentina. Creamos sitios web y estrategias digitales que convierten visitas en clientes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
