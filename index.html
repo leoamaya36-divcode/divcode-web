@@ -69,20 +69,20 @@
          GOOGLE ANALYTICS 4 (GA4 - gtag.js)
          Reemplazá 'G-XXXXXXXXXX' por tu ID real de medición de GA4.
     ====================================================================== -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-    <script>
-      window.DIVCODE_GA4_ID = 'G-6CL989T3CC';
-      window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        dataLayer.push(arguments);
-      }
-      window.gtag = gtag;
-      gtag('js', new Date());
-      gtag('config', window.DIVCODE_GA4_ID, {
-        anonymize_ip: true,
-        send_page_view: true
-      });
-    </script>
+   <script async src="https://www.googletagmanager.com/gtag/js?id=G-6CL989T3CC"></script>
+<script>
+  window.DIVCODE_GA4_ID = 'G-6CL989T3CC';
+  window.dataLayer = window.dataLayer || [];
+  function gtag() {
+    dataLayer.push(arguments);
+  }
+  window.gtag = gtag;
+  gtag('js', new Date());
+  gtag('config', window.DIVCODE_GA4_ID, {
+    anonymize_ip: true,
+    send_page_view: true
+  });
+</script>
 
     <!-- Carga temprana del idioma según parámetro ?lang= o localStorage y activación segura de animaciones -->
     <script>
